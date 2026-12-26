@@ -1,442 +1,458 @@
 ﻿Site;Tür;Anahtar kelime / Sayfa;Sıra (önceki 28 gün);Sıra (son 28 gün);Değişim (+ = yükseldi);Tıklama (önceki);Tıklama (son);Gösterim (son);Tıklama oranı %;Tahmini ek tıklama (3. sıraya çıkarsa)
-avsa.com;Anahtar kelime;istanbul bursa feribot;9,7;6,0;3,7;0;0;1038;0,0;104
-avsa.com;Anahtar kelime;bursa istanbul feribot;7,8;6,1;1,7;1;0;706;0,0;71
-avsa.com;Anahtar kelime;mudanya istanbul feribot;10,5;5,3;5,2;0;0;544;0,0;54
-avsa.com;Anahtar kelime;avşa adası nereye bağlı;8,3;6,4;1,9;0;5;554;0,9;50
-avsa.com;Anahtar kelime;avşa hava durumu;21,5;9,8;11,7;3;0;461;0,0;46
-avsa.com;Anahtar kelime;avşa adası;12,7;11,4;1,3;6;11;563;2,0;45
-avsa.com;Anahtar kelime;avşa otelleri;17,5;18,2;-0,7;2;1;353;0,3;34
-avsa.com;Anahtar kelime;mudanya feribot seferleri;6,1;6,0;0,1;0;0;322;0,0;32
-avsa.com;Anahtar kelime;mudanya arabalı feribot fiyatları;11,0;11,4;-0,4;0;2;332;0,6;31
-avsa.com;Anahtar kelime;marmara roro;12,4;9,3;3,1;0;1;304;0,3;29
-avsa.com;Anahtar kelime;mudanya yenikapı feribot;8,6;7,1;1,5;1;0;284;0,0;28
-avsa.com;Anahtar kelime;avşa nereye bağlı;9,0;6,3;2,7;0;0;280;0,0;28
-avsa.com;Anahtar kelime;istanbul mudanya feribot;8,1;7,1;1,0;0;0;273;0,0;27
-avsa.com;Anahtar kelime;avşa adası apart fiyatları;11,2;9,9;1,3;1;1;266;0,4;26
-avsa.com;Anahtar kelime;avşa adası nerede;19,4;8,7;10,7;0;0;251;0,0;25
-avsa.com;Anahtar kelime;istanbul bursa feribot seferleri;13,1;8,4;4,7;0;0;175;0,0;18
-avsa.com;Anahtar kelime;avşa pansiyon;18,1;18,7;-0,6;1;0;174;0,0;17
-avsa.com;Anahtar kelime;bursa feribot;10,8;7,5;3,3;0;0;164;0,0;16
-avsa.com;Anahtar kelime;mudanya arabalı feribot;7,7;6,2;1,5;0;0;162;0,0;16
-avsa.com;Anahtar kelime;avşa adası hava durumu;16,4;10,3;6,1;0;0;159;0,0;16
-avsa.com;Anahtar kelime;avşa adası otelleri;17,4;17,9;-0,5;0;0;159;0,0;16
-avsa.com;Anahtar kelime;feribot bursa istanbul;14,9;6,2;8,7;0;0;158;0,0;16
-avsa.com;Anahtar kelime;tekirdağ erdek feribot;7,9;6,7;1,2;1;6;211;2,8;15
-avsa.com;Anahtar kelime;erdek tekirdağ feribot;9,7;8,3;1,4;1;3;173;1,7;14
-avsa.com;Anahtar kelime;erdek avşa feribot saatleri;24,1;14,3;9,8;0;1;154;0,6;14
-avsa.com;Anahtar kelime;bursa feribot seferleri;7,8;7,8;0,0;1;0;141;0,0;14
-avsa.com;Anahtar kelime;avşa'da hava durumu;10,3;9,6;0,7;0;0;140;0,0;14
-avsa.com;Anahtar kelime;hava durumu avşa;21,5;10,1;11,4;2;0;140;0,0;14
-avsa.com;Anahtar kelime;roro seferleri;9,4;11,6;-2,2;0;0;135;0,0;14
-avsa.com;Anahtar kelime;tekirdağ avşa feribot;20,0;15,7;4,3;2;1;140;0,7;13
-avsa.com;Anahtar kelime;ömer kaptan;3,5;4,6;-1,1;1;1;138;0,7;13
-avsa.com;Anahtar kelime;avşa adası pansiyon fiyatları;14,9;14,7;0,2;0;0;133;0,0;13
-avsa.com;Anahtar kelime;mudanya feribot saatleri;7,5;7,5;0,0;0;0;123;0,0;12
-avsa.com;Anahtar kelime;istanbul bursa arabalı feribot fiyatları;14,0;10,8;3,2;0;0;121;0,0;12
-avsa.com;Anahtar kelime;bursa feribot saatleri;8,4;7,7;0,7;0;0;120;0,0;12
-avsa.com;Anahtar kelime;avşa adası otel;9,6;8,1;1,5;1;3;140;2,1;11
-avsa.com;Anahtar kelime;marmara adası feribot;12,7;7,9;4,8;0;2;134;1,5;11
-avsa.com;Anahtar kelime;bursa feribot ücreti;10,1;12,3;-2,2;0;0;114;0,0;11
-avsa.com;Anahtar kelime;bursa istanbul vapur;13,8;7,6;6,2;0;0;103;0,0;10
-avsa.com;Anahtar kelime;istanbul bursa arabalı vapur;21,3;7,3;14,0;0;0;99;0,0;10
-avsa.com;Anahtar kelime;avşa feribot;9,4;11,3;-1,9;1;0;98;0,0;10
+avsa.com;Anahtar kelime;istanbul bursa feribot;9,5;5,9;3,6;0;0;1085;0,0;108
+avsa.com;Anahtar kelime;bursa istanbul feribot;7,7;6,0;1,7;1;0;727;0,0;73
+avsa.com;Anahtar kelime;mudanya istanbul feribot;9,6;5,3;4,3;0;0;569;0,0;57
+avsa.com;Anahtar kelime;avşa adası nereye bağlı;8,2;6,4;1,8;0;5;569;0,9;52
+avsa.com;Anahtar kelime;avşa adası;12,0;11,7;0,3;6;13;618;2,1;49
+avsa.com;Anahtar kelime;avşa hava durumu;20,2;9,8;10,4;3;0;463;0,0;46
+avsa.com;Anahtar kelime;avşa otelleri;17,1;17,8;-0,7;2;1;358;0,3;35
+avsa.com;Anahtar kelime;mudanya feribot seferleri;6,1;5,9;0,2;0;0;350;0,0;35
+avsa.com;Anahtar kelime;mudanya arabalı feribot fiyatları;11,0;11,4;-0,4;0;2;329;0,6;31
+avsa.com;Anahtar kelime;mudanya yenikapı feribot;8,6;7,0;1,6;1;0;302;0,0;30
+avsa.com;Anahtar kelime;marmara roro;11,6;9,4;2,2;0;1;299;0,3;29
+avsa.com;Anahtar kelime;avşa nereye bağlı;9,0;6,0;3,0;0;0;286;0,0;29
+avsa.com;Anahtar kelime;avşa adası nerede;19,4;8,7;10,7;0;0;284;0,0;28
+avsa.com;Anahtar kelime;istanbul mudanya feribot;8,0;7,0;1,0;0;0;282;0,0;28
+avsa.com;Anahtar kelime;avşa adası apart fiyatları;11,1;9,9;1,2;1;1;253;0,4;24
+avsa.com;Anahtar kelime;istanbul bursa feribot seferleri;13,0;8,3;4,7;0;0;179;0,0;18
+avsa.com;Anahtar kelime;mudanya arabalı feribot;7,9;6,1;1,8;0;0;172;0,0;17
+avsa.com;Anahtar kelime;avşa pansiyon;17,5;18,7;-1,2;1;0;171;0,0;17
+avsa.com;Anahtar kelime;bursa feribot;10,5;7,4;3,1;0;0;165;0,0;16
+avsa.com;Anahtar kelime;avşa adası hava durumu;15,8;10,3;5,5;0;0;157;0,0;16
+avsa.com;Anahtar kelime;feribot bursa istanbul;12,5;6,2;6,3;0;0;156;0,0;16
+avsa.com;Anahtar kelime;tekirdağ erdek feribot;7,6;6,9;0,7;2;5;196;2,6;15
+avsa.com;Anahtar kelime;avşa adası otelleri;17,0;17,4;-0,4;0;1;163;0,6;15
+avsa.com;Anahtar kelime;bursa feribot seferleri;7,9;7,5;0,4;1;0;149;0,0;15
+avsa.com;Anahtar kelime;erdek tekirdağ feribot;9,7;8,3;1,4;2;3;166;1,8;14
+avsa.com;Anahtar kelime;erdek avşa feribot saatleri;21,4;13,9;7,5;0;2;164;1,2;14
+avsa.com;Anahtar kelime;avşa'da hava durumu;10,4;9,5;0,9;0;0;144;0,0;14
+avsa.com;Anahtar kelime;hava durumu avşa;21,5;10,1;11,4;2;0;141;0,0;14
+avsa.com;Anahtar kelime;roro seferleri;9,4;11,6;-2,2;0;0;137;0,0;14
+avsa.com;Anahtar kelime;tekirdağ avşa feribot;20,2;15,6;4,6;1;1;140;0,7;13
+avsa.com;Anahtar kelime;ömer kaptan;3,5;4,8;-1,3;1;1;140;0,7;13
+avsa.com;Anahtar kelime;avşa adası pansiyon fiyatları;14,7;14,3;0,4;0;0;134;0,0;13
+avsa.com;Anahtar kelime;mudanya feribot saatleri;7,5;7,4;0,1;0;0;130;0,0;13
+avsa.com;Anahtar kelime;bursa feribot saatleri;8,5;7,7;0,8;0;0;126;0,0;13
+avsa.com;Anahtar kelime;istanbul bursa arabalı feribot fiyatları;14,4;10,7;3,7;0;0;126;0,0;13
+avsa.com;Anahtar kelime;marmara adası feribot;12,4;7,8;4,6;0;2;135;1,5;12
+avsa.com;Anahtar kelime;bursa istanbul vapur;13,8;7,7;6,1;0;0;107;0,0;11
+avsa.com;Anahtar kelime;avşa adası otel;9,5;8,1;1,4;1;3;134;2,2;10
+avsa.com;Anahtar kelime;bursa feribot ücreti;10,5;12,3;-1,8;0;0;102;0,0;10
+avsa.com;Anahtar kelime;istanbul bursa arabalı vapur;21,5;7,1;14,4;0;0;101;0,0;10
+avsa.com;Anahtar kelime;avşa feribot;9,4;11,2;-1,8;1;0;100;0,0;10
 avsa.com;Anahtar kelime;istanbul bursa vapur;16,2;7,8;8,4;0;0;96;0,0;10
-avsa.com;Anahtar kelime;erdek marmara adası feribot;11,5;9,4;2,1;1;11;199;5,5;9
-avsa.com;Anahtar kelime;erdek avşa feribot;20,9;16,8;4,1;0;1;105;1,0;9
-avsa.com;Anahtar kelime;avşa feribot seferleri;13,4;8,4;5,0;3;1;98;1,0;9
-avsa.com;Anahtar kelime;mudanya feribot;16,9;9,0;7,9;0;0;94;0,0;9
-avsa.com;Anahtar kelime;bursa vapur;8,5;7,1;1,4;0;0;89;0,0;9
-avsa.com;Anahtar kelime;erdek marmara adası feribot saatleri;9,3;7,9;1,4;0;9;170;5,3;8
-avsa.com;Anahtar kelime;erdek tekirdağ feribot fiyatları;11,2;13,0;-1,8;1;0;79;0,0;8
-avsa.com;Anahtar kelime;avşa adasına nasıl gidilir;13,9;10,1;3,8;3;8;147;5,4;7
-avsa.com;Anahtar kelime;marmara adası feribot seferleri;19,4;8,9;10,5;0;5;123;4,1;7
-avsa.com;Anahtar kelime;avşa otelleri denize sıfır;31,9;16,6;15,3;0;1;77;1,3;7
-avsa.com;Anahtar kelime;avşa otel;8,3;9,4;-1,1;0;0;73;0,0;7
-avsa.com;Anahtar kelime;feribot istanbul bursa;12,8;8,4;4,4;0;0;73;0,0;7
-avsa.com;Anahtar kelime;roro;11,6;9,7;1,9;0;0;69;0,0;7
-avsa.com;Anahtar kelime;adalar 1 sefer saatleri;6,1;9,9;-3,8;3;0;68;0,0;7
-avsa.com;Anahtar kelime;avşa adası pansiyonları;15,7;11,8;3,9;2;0;67;0,0;7
-avsa.com;Anahtar kelime;erdek feribot seferleri;35,5;12,0;23,5;0;0;64;0,0;6
-avsa.com;Anahtar kelime;avşa isminin anlamı;6,6;6,9;-0,3;0;0;63;0,0;6
-avsa.com;Anahtar kelime;marmara roro seferleri;13,9;10,7;3,2;2;0;63;0,0;6
-avsa.com;Anahtar kelime;furkan pansiyon fotoğraflar;5,8;4,8;1,0;0;0;60;0,0;6
-avsa.com;Anahtar kelime;erdek tekirdağ feribot kaç saat;10,5;11,1;-0,6;0;0;59;0,0;6
-avsa.com;Anahtar kelime;avşa nerede;10,0;7,7;2,3;0;0;58;0,0;6
-avsa.com;Anahtar kelime;avşada hava durumu;10,7;9,3;1,4;0;0;57;0,0;6
-avsa.com;Anahtar kelime;tekirdağ marmara adası feribot;9,0;6,0;3,0;3;7;122;5,7;5
-avsa.com;Anahtar kelime;avsa;9,5;10,4;-0,9;2;4;88;4,5;5
-avsa.com;Anahtar kelime;avşa adası feribot seferleri;19,6;13,9;5,7;0;3;78;3,8;5
-avsa.com;Anahtar kelime;adalar 1;3,7;3,1;0,6;11;2;69;2,9;5
-avsa.com;Anahtar kelime;marmara adası feribot fiyatları;14,9;14,3;0,6;0;1;63;1,6;5
-avsa.com;Anahtar kelime;ciner roro;6,4;6,4;0,0;0;0;54;0,0;5
-avsa.com;Anahtar kelime;mudanya feribot ücreti;11,7;11,5;0,2;0;0;54;0,0;5
-avsa.com;Anahtar kelime;bursa istanbul feribot seferleri;23,1;9,3;13,8;0;0;52;0,0;5
-avsa.com;Anahtar kelime;gestaş seferleri;;4,8;yeni;;0;52;0,0;5
-avsa.com;Anahtar kelime;ekinlik adası;17,8;11,2;6,6;0;0;51;0,0;5
-avsa.com;Anahtar kelime;dikmen apart otel;12,1;12,2;-0,1;0;0;50;0,0;5
-avsa.com;Anahtar kelime;karabiga otel;11,6;12,2;-0,6;0;0;50;0,0;5
-avsa.com;Anahtar kelime;tekirdağ avşa feribot saatleri;13,3;11,6;1,7;0;0;50;0,0;5
-avsa.com;Anahtar kelime;avşa adası otel fiyatları;10,7;10,7;0,0;0;0;49;0,0;5
-avsa.com;Anahtar kelime;dikmen apart;9,4;10,2;-0,8;0;0;49;0,0;5
-avsa.com;Anahtar kelime;arabalı feribot bursa;16,8;7,7;9,1;0;0;47;0,0;5
+avsa.com;Anahtar kelime;mudanya feribot;15,8;9,1;6,7;0;0;95;0,0;10
+avsa.com;Anahtar kelime;erdek avşa feribot;19,7;16,6;3,1;0;1;104;1,0;9
+avsa.com;Anahtar kelime;avşa feribot seferleri;12,9;8,3;4,6;2;1;100;1,0;9
+avsa.com;Anahtar kelime;bursa vapur;8,6;7,0;1,6;0;0;93;0,0;9
+avsa.com;Anahtar kelime;erdek marmara adası feribot saatleri;9,3;7,8;1,5;0;9;171;5,3;8
+avsa.com;Anahtar kelime;erdek tekirdağ feribot fiyatları;11,0;13,2;-2,2;1;0;75;0,0;8
+avsa.com;Anahtar kelime;feribot istanbul bursa;12,8;8,3;4,5;0;0;75;0,0;8
+avsa.com;Anahtar kelime;avşa adasına nasıl gidilir;13,6;10,2;3,4;4;7;145;4,8;7
+avsa.com;Anahtar kelime;marmara adası feribot seferleri;19,0;8,7;10,3;0;5;125;4,0;7
+avsa.com;Anahtar kelime;avşa otelleri denize sıfır;31,1;16,7;14,4;0;1;76;1,3;7
+avsa.com;Anahtar kelime;avşa otel;8,2;9,4;-1,2;0;0;71;0,0;7
+avsa.com;Anahtar kelime;erdek feribot seferleri;35,5;11,4;24,1;0;0;71;0,0;7
+avsa.com;Anahtar kelime;marmara roro seferleri;12,2;10,5;1,7;1;0;71;0,0;7
+avsa.com;Anahtar kelime;roro;11,6;9,7;1,9;0;0;71;0,0;7
+avsa.com;Anahtar kelime;avşa nerede;10,0;7,7;2,3;0;0;66;0,0;7
+avsa.com;Anahtar kelime;erdek marmara adası feribot;11,4;9,0;2,4;1;15;211;7,1;6
+avsa.com;Anahtar kelime;erdek tekirdağ feribot kaç saat;10,4;16,4;-6,0;0;1;67;1,5;6
+avsa.com;Anahtar kelime;avşa adası pansiyonları;15,3;11,8;3,5;1;0;65;0,0;6
+avsa.com;Anahtar kelime;adalar 1 sefer saatleri;6,0;10,1;-4,1;3;0;64;0,0;6
+avsa.com;Anahtar kelime;avşa isminin anlamı;6,6;6,9;-0,3;0;0;64;0,0;6
+avsa.com;Anahtar kelime;tekirdağ avşa feribot saatleri;13,3;16,3;-3,0;0;0;62;0,0;6
+avsa.com;Anahtar kelime;furkan pansiyon fotoğraflar;5,8;4,8;1,0;0;0;61;0,0;6
+avsa.com;Anahtar kelime;avşada hava durumu;10,0;9,3;0,7;0;0;56;0,0;6
+avsa.com;Anahtar kelime;tekirdağ marmara adası feribot;8,6;5,5;3,1;4;7;122;5,7;5
+avsa.com;Anahtar kelime;avşa adası feribot seferleri;18,9;13,9;5,0;0;3;78;3,8;5
+avsa.com;Anahtar kelime;adalar 1;3,7;3,2;0,5;10;2;68;2,9;5
+avsa.com;Anahtar kelime;marmara adası feribot fiyatları;13,1;14,8;-1,7;0;1;61;1,6;5
+avsa.com;Anahtar kelime;bursa istanbul feribot seferleri;23,3;8,9;14,4;0;0;54;0,0;5
+avsa.com;Anahtar kelime;ciner roro;7,2;6,2;1,0;0;0;54;0,0;5
+avsa.com;Anahtar kelime;gestaş seferleri;6,0;4,8;1,2;0;0;54;0,0;5
+avsa.com;Anahtar kelime;mudanya feribot ücreti;11,8;11,5;0,3;0;0;54;0,0;5
+avsa.com;Anahtar kelime;dikmen apart otel;12,0;12,2;-0,2;0;0;53;0,0;5
+avsa.com;Anahtar kelime;dikmen apart;9,6;10,3;-0,7;0;0;50;0,0;5
+avsa.com;Anahtar kelime;arabalı feribot bursa;16,8;7,5;9,3;0;0;49;0,0;5
+avsa.com;Anahtar kelime;ekinlik adası;15,1;11,3;3,8;0;0;49;0,0;5
+avsa.com;Anahtar kelime;gestaş gemi seferleri;;3,7;yeni;;0;49;0,0;5
+avsa.com;Anahtar kelime;avşa adası otel fiyatları;10,5;11,3;-0,8;0;0;46;0,0;5
 avsa.com;Anahtar kelime;avşa adası yol tarifi;6,0;4,8;1,2;0;0;46;0,0;5
+avsa.com;Anahtar kelime;karabiga otel;11,5;12,3;-0,8;0;0;46;0,0;5
 avsa.com;Anahtar kelime;mudanya vapur seferleri;6,5;6,7;-0,2;0;0;46;0,0;5
-avsa.com;Anahtar kelime;erdek marmara adası feribot fiyatları;16,8;17,2;-0,4;0;1;51;2,0;4
+avsa.com;Anahtar kelime;yenikapı mudanya feribot saatleri;11,7;10,0;1,7;0;0;46;0,0;5
+avsa.com;Anahtar kelime;avsa;9,8;10,3;-0,5;2;4;83;4,8;4
+avsa.com;Anahtar kelime;erdek marmara adası feribot fiyatları;14,3;17,4;-3,1;0;1;49;2,0;4
 avsa.com;Anahtar kelime;erdek tekirdağ feribot seferleri;9,3;8,9;0,4;0;1;49;2,0;4
 avsa.com;Anahtar kelime;aydın kaptan 2 sefer saatleri;;8,7;yeni;;1;46;2,2;4
-avsa.com;Anahtar kelime;erdek barbaros feribotu fiyatları;8,8;9,2;-0,4;0;0;45;0,0;4
-avsa.com;Anahtar kelime;yenikapı mudanya feribot saatleri;11,5;10,1;1,4;0;0;44;0,0;4
-avsa.com;Anahtar kelime;avşa apartlar;5,0;18,8;-13,8;0;0;43;0,0;4
-avsa.com;Anahtar kelime;avşa pansiyonlar;28,1;19,8;8,3;0;0;43;0,0;4
-avsa.com;Anahtar kelime;gestaş gemi seferleri;5,5;3,7;1,8;0;0;43;0,0;4
-avsa.com;Anahtar kelime;avşa adası yüzölçümü;5,7;7,0;-1,3;0;0;41;0,0;4
-avsa.com;Anahtar kelime;aydın kaptan 2;6,1;8,4;-2,3;0;0;41;0,0;4
-avsa.com;Anahtar kelime;bursa arabalı vapur;14,9;10,6;4,3;0;0;40;0,0;4
+avsa.com;Anahtar kelime;avşa apartlar;4,9;19,3;-14,4;0;0;42;0,0;4
+avsa.com;Anahtar kelime;erdek barbaros feribotu fiyatları;8,9;9,3;-0,4;0;0;42;0,0;4
+avsa.com;Anahtar kelime;avşa adası yüzölçümü;5,8;7,0;-1,2;0;0;41;0,0;4
+avsa.com;Anahtar kelime;bursa arabalı vapur;15,5;9,9;5,6;0;0;41;0,0;4
+avsa.com;Anahtar kelime;arabalı feribot bursa istanbul fiyat;10,8;9,9;0,9;0;0;40;0,0;4
+avsa.com;Anahtar kelime;avşaya nasıl gidilir;7,2;12,8;-5,6;0;0;40;0,0;4
+avsa.com;Anahtar kelime;aydın kaptan 2;6,1;8,4;-2,3;0;0;40;0,0;4
 avsa.com;Anahtar kelime;istanbul avşa feribot;13,1;17,8;-4,7;0;0;40;0,0;4
 avsa.com;Anahtar kelime;yarın avşa'da hava durumu;9,6;7,9;1,7;0;0;40;0,0;4
-avsa.com;Anahtar kelime;avşaya nasıl gidilir;7,2;12,9;-5,7;0;0;39;0,0;4
-avsa.com;Anahtar kelime;çankırı apart otel;15,6;13,0;2,6;0;0;38;0,0;4
-avsa.com;Anahtar kelime;bursa feribot fiyatları;15,5;13,7;1,8;0;0;37;0,0;4
-avsa.com;Anahtar kelime;marmara roro seferleri iptal mi;;6,8;yeni;;0;37;0,0;4
-avsa.com;Anahtar kelime;tekirdağ erdek feribot fiyatları;12,3;10,3;2,0;1;0;37;0,0;4
-avsa.com;Anahtar kelime;yenikapi mudanya hizli feribot saatleri;10,1;9,3;0,8;0;0;37;0,0;4
+avsa.com;Anahtar kelime;yenikapi mudanya hizli feribot saatleri;10,1;9,4;0,7;0;0;40;0,0;4
+avsa.com;Anahtar kelime;bursa feribot istanbul;14,8;7,7;7,1;0;0;38;0,0;4
+avsa.com;Anahtar kelime;marmara roro seferleri iptal mi;;6,8;yeni;;0;38;0,0;4
+avsa.com;Anahtar kelime;çankırı apart otel;15,8;12,8;3,0;0;0;38;0,0;4
+avsa.com;Anahtar kelime;tekirdağ erdek feribot fiyatları;12,2;10,4;1,8;1;0;37;0,0;4
+avsa.com;Anahtar kelime;avşa hava durumu 5 günlük;;9,2;yeni;;0;36;0,0;4
 avsa.com;Anahtar kelime;bursa arabalı feribot;20,5;10,4;10,1;0;0;36;0,0;4
-avsa.com;Anahtar kelime;bursa feribot istanbul;14,8;8,0;6,8;0;0;35;0,0;4
-avsa.com;Anahtar kelime;tekirdağ, erdek feribot fiyatları;9,3;8,0;1,3;0;1;45;2,2;3
-avsa.com;Anahtar kelime;avşa adası ulaşım;23,4;10,4;13,0;0;1;37;2,7;3
-avsa.com;Anahtar kelime;avşa otel fiyatları;14,9;12,1;2,8;0;1;36;2,8;3
+avsa.com;Anahtar kelime;bursa feribot fiyatları;15,6;13,8;1,8;0;0;36;0,0;4
+avsa.com;Anahtar kelime;tekirdağ, erdek feribot fiyatları;9,2;8,0;1,2;0;1;42;2,4;3
+avsa.com;Anahtar kelime;avşa adası ulaşım;25,2;10,4;14,8;0;1;37;2,7;3
+avsa.com;Anahtar kelime;avşa otel fiyatları;14,8;12,5;2,3;0;1;36;2,8;3
+avsa.com;Anahtar kelime;avşa feribot saatleri;19,1;7,6;11,5;1;1;35;2,9;3
 avsa.com;Anahtar kelime;avşa adası nereye bağlı?;9,2;7,3;1,9;0;0;34;0,0;3
-avsa.com;Anahtar kelime;arabalı feribot bursa istanbul fiyat;10,8;10,3;0,5;0;0;33;0,0;3
-avsa.com;Anahtar kelime;avşa adası apart;13,9;11,4;2,5;1;0;33;0,0;3
+avsa.com;Anahtar kelime;ido avşa bilet;11,4;8,0;3,4;0;0;34;0,0;3
+avsa.com;Anahtar kelime;avşa adası apart;13,8;11,4;2,4;1;0;33;0,0;3
 avsa.com;Anahtar kelime;avşa apart fiyatları;12,8;9,9;2,9;0;0;33;0,0;3
-avsa.com;Anahtar kelime;avşa yiğitler köyü;4,9;7,3;-2,4;0;0;33;0,0;3
-avsa.com;Anahtar kelime;erdek tekirdağ feribot saatleri;8,7;8,0;0,7;2;0;32;0,0;3
-avsa.com;Anahtar kelime;ido avşa bilet;12,3;8,0;4,3;0;0;32;0,0;3
-avsa.com;Anahtar kelime;roro sefer saatleri;8,9;7,6;1,3;0;0;32;0,0;3
-avsa.com;Anahtar kelime;avşa feribot fiyatları;26,2;19,8;6,4;0;0;31;0,0;3
-avsa.com;Anahtar kelime;furkan pansiyon;10,0;9,5;0,5;0;0;31;0,0;3
-avsa.com;Anahtar kelime;avşa hava durumu 5 günlük;;9,5;yeni;;0;30;0,0;3
-avsa.com;Anahtar kelime;avşa hava durumu 7 günlük;8,9;7,1;1,8;0;0;30;0,0;3
+avsa.com;Anahtar kelime;avşa yiğitler köyü;4,7;7,4;-2,7;0;0;33;0,0;3
+avsa.com;Anahtar kelime;erdek tekirdağ feribot saatleri;8,7;8,0;0,7;2;0;33;0,0;3
+avsa.com;Anahtar kelime;mudanya istanbul arası feribotla kaç saat;;10,6;yeni;;0;33;0,0;3
+avsa.com;Anahtar kelime;avşa feribot fiyatları;26,2;19,4;6,8;0;0;32;0,0;3
+avsa.com;Anahtar kelime;feribot bursa;8,5;10,2;-1,7;0;0;31;0,0;3
+avsa.com;Anahtar kelime;ambarlı bandırma ro-ro fiyatları;11,8;8,9;2,9;0;0;30;0,0;3
+avsa.com;Anahtar kelime;avşa adası nerede hangi ilde;2,4;7,3;-4,9;0;0;30;0,0;3
 avsa.com;Anahtar kelime;bursa vapur seferleri;5,3;5,0;0,3;0;0;30;0,0;3
-avsa.com;Anahtar kelime;feribot bursa;7,8;10,4;-2,6;0;0;30;0,0;3
-avsa.com;Anahtar kelime;mudanya ido seferleri;29,6;6,0;23,6;0;0;30;0,0;3
-avsa.com;Anahtar kelime;yenikapı avşa feribot;4,5;6,5;-2,0;1;0;30;0,0;3
-avsa.com;Anahtar kelime;avşa günlük kiralık ev;26,5;19,6;6,9;0;0;29;0,0;3
-avsa.com;Anahtar kelime;feribot saatleri;9,0;7,6;1,4;0;0;29;0,0;3
+avsa.com;Anahtar kelime;furkan pansiyon;10,1;9,4;0,7;0;0;30;0,0;3
+avsa.com;Anahtar kelime;roro sefer saatleri;8,9;7,6;1,3;0;0;30;0,0;3
+avsa.com;Anahtar kelime;avşa adası havuzlu oteller;17,6;9,1;8,5;0;0;29;0,0;3
+avsa.com;Anahtar kelime;avşa hava durumu 7 günlük;8,9;7,1;1,8;0;0;29;0,0;3
+avsa.com;Anahtar kelime;erdek avşa feribot fiyatları;16,2;12,4;3,8;1;0;29;0,0;3
 avsa.com;Anahtar kelime;hava durumu;7,5;9,3;-1,8;0;0;29;0,0;3
-avsa.com;Anahtar kelime;mudanya istanbul arası feribotla kaç saat;;10,6;yeni;;0;29;0,0;3
+avsa.com;Anahtar kelime;mudanya ido seferleri;28,3;5,4;22,9;0;0;29;0,0;3
 avsa.com;Anahtar kelime;paşalimanı adası balıklı köyü pansiyon;13,7;9,1;4,6;0;0;29;0,0;3
-avsa.com;Anahtar kelime;ambarlı bandırma ro-ro fiyatları;11,8;9,0;2,8;0;0;28;0,0;3
+avsa.com;Anahtar kelime;tekirdağ bandırma feribot araç fiyatları;10,7;9,7;1,0;0;0;29;0,0;3
 avsa.com;Anahtar kelime;anı motel avşa;15,0;13,7;1,3;0;0;28;0,0;3
-avsa.com;Anahtar kelime;avşa adası nerede hangi ilde;2,4;7,7;-5,3;0;0;28;0,0;3
-avsa.com;Anahtar kelime;kayra butik otel;6,3;7,3;-1,0;1;0;28;0,0;3
-avsa.com;Anahtar kelime;avşa adası havuzlu oteller;17,6;9,0;8,6;0;0;27;0,0;3
-avsa.com;Anahtar kelime;bursa istanbul arabalı feribot;19,6;12,6;7,0;0;0;27;0,0;3
-avsa.com;Anahtar kelime;erdek avşa feribot fiyatları;16,2;12,5;3,7;1;0;27;0,0;3
+avsa.com;Anahtar kelime;avşa günlük kiralık ev;25,7;19,7;6,0;0;0;28;0,0;3
+avsa.com;Anahtar kelime;erdek saraylar feribot saatleri;8,2;5,8;2,4;0;0;28;0,0;3
+avsa.com;Anahtar kelime;feribot saatleri;9,0;7,5;1,5;0;0;28;0,0;3
+avsa.com;Anahtar kelime;yenikapı avşa feribot;4,8;6,5;-1,7;1;0;28;0,0;3
+avsa.com;Anahtar kelime;avşa adası fotoğraflar;8,4;8,6;-0,2;0;0;27;0,0;3
+avsa.com;Anahtar kelime;kayra butik otel;7,4;6,8;0,6;1;0;27;0,0;3
 avsa.com;Anahtar kelime;roro marmara;26,3;4,8;21,5;0;0;27;0,0;3
+avsa.com;Anahtar kelime;yenikapı bursa feribot;11,8;10,2;1,6;0;0;27;0,0;3
+avsa.com;Anahtar kelime;bandırma marmara adası feribot;10,0;8,4;1,6;0;0;26;0,0;3
 avsa.com;Anahtar kelime;budo sefer saatleri ve fiyatları;;11,6;yeni;;0;26;0,0;3
-avsa.com;Anahtar kelime;erdek saraylar feribot saatleri;8,2;6,1;2,1;0;0;26;0,0;3
-avsa.com;Anahtar kelime;tekirdağ bandırma feribot araç fiyatları;10,7;9,7;1,0;0;0;26;0,0;3
-avsa.com;Anahtar kelime;yenikapı bursa feribot;11,9;10,4;1,5;0;0;26;0,0;3
-avsa.com;Anahtar kelime;avşa adası nasıl gidilir;12,8;7,3;5,5;1;2;35;5,7;2
-avsa.com;Anahtar kelime;yener c gemisi;5,0;6,2;-1,2;1;2;35;5,7;2
-avsa.com;Anahtar kelime;avşa feribot saatleri;24,5;7,6;16,9;1;1;34;2,9;2
-avsa.com;Anahtar kelime;ido avşa;8,9;9,1;-0,2;0;1;30;3,3;2
-avsa.com;Anahtar kelime;avşar apart;7,2;10,2;-3,0;0;1;28;3,6;2
-avsa.com;Anahtar kelime;avşa anı motel;7,1;10,5;-3,4;7;1;27;3,7;2
-avsa.com;Anahtar kelime;marmara adası tekirdağ feribot seferleri;9,2;6,6;2,6;0;1;26;3,8;2
-avsa.com;Anahtar kelime;bandırma marmara adası feribot;10,0;8,6;1,4;0;0;25;0,0;2
-avsa.com;Anahtar kelime;bandırma tekirdağ feribot kaç tl;10,6;13,6;-3,0;1;0;25;0,0;2
-avsa.com;Anahtar kelime;dikmen pansiyon;18,1;15,3;2,8;0;0;25;0,0;2
+avsa.com;Anahtar kelime;yener c gemisi;5,0;6,0;-1,0;1;2;37;5,4;2
+avsa.com;Anahtar kelime;avşa adası feribot saatleri;9,4;19,8;-10,4;0;1;30;3,3;2
+avsa.com;Anahtar kelime;ido avşa;9,2;9,1;0,1;0;1;30;3,3;2
+avsa.com;Anahtar kelime;avşa adası bilet fiyatları;19,5;17,7;1,8;0;1;26;3,8;2
+avsa.com;Anahtar kelime;avşar apart;7,5;10,7;-3,2;0;1;26;3,8;2
+avsa.com;Anahtar kelime;bursa istanbul arabalı feribot;19,9;11,8;8,1;0;0;25;0,0;2
+avsa.com;Anahtar kelime;erdek paşalimanı adası pansiyon;21,0;18,0;3,0;0;0;25;0,0;2
 avsa.com;Anahtar kelime;mudanya feribot fiyatları;17,9;12,1;5,8;0;0;25;0,0;2
-avsa.com;Anahtar kelime;mudanya yenikapı feribot bileti;12,9;14,2;-1,3;0;0;25;0,0;2
-avsa.com;Anahtar kelime;ayışığı pansiyon;11,5;13,2;-1,7;0;0;24;0,0;2
+avsa.com;Anahtar kelime;mudanya yenikapı feribot bileti;12,6;14,2;-1,6;0;0;25;0,0;2
+avsa.com;Anahtar kelime;özkaptan avşa;1,8;19,7;-17,9;1;0;25;0,0;2
+avsa.com;Anahtar kelime;altınkum tatil konakları;1,6;5,8;-4,2;0;0;24;0,0;2
 avsa.com;Anahtar kelime;bursa mudanya istanbul feribot;5,0;4,3;0,7;0;0;24;0,0;2
-avsa.com;Anahtar kelime;erdek paşalimanı adası pansiyon;21,0;18,8;2,2;0;0;24;0,0;2
+avsa.com;Anahtar kelime;dikmen pansiyon;17,5;15,5;2,0;0;0;24;0,0;2
 avsa.com;Anahtar kelime;istanbuldan bursaya feribot;21,7;15,6;6,1;0;0;24;0,0;2
-avsa.com;Anahtar kelime;mudanya yenikapı arabalı feribot;13,5;11,5;2,0;0;0;24;0,0;2
-avsa.com;Anahtar kelime;altınkum tatil konakları;1,6;5,9;-4,3;0;0;23;0,0;2
+avsa.com;Anahtar kelime;mudanya arabalı vapur;18,9;12,2;6,7;0;0;24;0,0;2
+avsa.com;Anahtar kelime;mudanyadan istanbula feribot;5,0;4,6;0,4;0;0;24;0,0;2
+avsa.com;Anahtar kelime;vera apart;;6,7;yeni;;0;24;0,0;2
+avsa.com;Anahtar kelime;yaren türkü evi;5,5;7,6;-2,1;0;0;24;0,0;2
+avsa.com;Anahtar kelime;yenikapı mudanya feribot bileti;12,3;13,2;-0,9;0;0;24;0,0;2
+avsa.com;Anahtar kelime;alya apart;1,0;7,4;-6,4;0;0;23;0,0;2
 avsa.com;Anahtar kelime;avsa hava durumu;11,6;10,9;0,7;0;0;23;0,0;2
-avsa.com;Anahtar kelime;avşa adası fotoğraflar;8,3;8,6;-0,3;0;0;23;0,0;2
-avsa.com;Anahtar kelime;avşa adası konaklama;17,9;8,7;9,2;1;0;23;0,0;2
 avsa.com;Anahtar kelime;avşa tekirdağ feribot;7,0;13,0;-6,0;0;0;23;0,0;2
-avsa.com;Anahtar kelime;bursa yenikapı feribot bileti;14,9;16,6;-1,7;0;0;23;0,0;2
+avsa.com;Anahtar kelime;ayışığı pansiyon;11,6;13,2;-1,6;0;0;23;0,0;2
+avsa.com;Anahtar kelime;bursa yenikapı feribot bileti;15,0;16,6;-1,6;0;0;23;0,0;2
+avsa.com;Anahtar kelime;efe suit;7,0;5,0;2,0;0;0;23;0,0;2
 avsa.com;Anahtar kelime;marmara adası erdek feribot;8,9;13,9;-5,0;0;0;23;0,0;2
-avsa.com;Anahtar kelime;mudanya arabalı vapur;18,9;12,5;6,4;0;0;23;0,0;2
-avsa.com;Anahtar kelime;mudanyadan istanbula feribot;5,1;4,7;0,4;0;0;23;0,0;2
-avsa.com;Anahtar kelime;tekirdağ saraylar feribot saatleri;7,8;7,9;-0,1;1;0;23;0,0;2
-avsa.com;Anahtar kelime;yaren türkü evi;5,5;7,6;-2,1;0;0;23;0,0;2
-avsa.com;Anahtar kelime;yenikapı bursa feribot saatleri;16,1;19,8;-3,7;0;0;23;0,0;2
-avsa.com;Anahtar kelime;yenikapı mudanya feribot bileti;12,0;13,3;-1,3;0;0;23;0,0;2
-avsa.com;Anahtar kelime;çeşmealtı otelleri;10,7;4,0;6,7;0;0;23;0,0;2
-avsa.com;Anahtar kelime;efe suit;7,1;4,7;2,4;0;0;22;0,0;2
-avsa.com;Anahtar kelime;elmas apart fotoğraflar;8,2;8,2;0,0;0;0;22;0,0;2
-avsa.com;Anahtar kelime;erdek marmara adası feribot kaç saat;9,2;19,3;-10,1;0;0;22;0,0;2
-avsa.com;Anahtar kelime;feribotla bursa;9,2;4,9;4,3;0;0;22;0,0;2
-avsa.com;Anahtar kelime;yiğitler köyü;6,8;6,5;0,3;0;0;22;0,0;2
-avsa.com;Anahtar kelime;alya apart;1,0;7,5;-6,5;0;0;21;0,0;2
+avsa.com;Anahtar kelime;mudanya yenikapı arabalı feribot;13,4;11,6;1,8;0;0;23;0,0;2
+avsa.com;Anahtar kelime;çeşmealtı otelleri;11,4;3,5;7,9;0;0;23;0,0;2
+avsa.com;Anahtar kelime;bandırma tekirdağ feribot kaç tl;10,2;14,3;-4,1;1;0;22;0,0;2
+avsa.com;Anahtar kelime;feribotla bursa;10,0;4,8;5,2;0;0;22;0,0;2
+avsa.com;Anahtar kelime;tanz avşa;50,8;19,0;31,8;0;0;22;0,0;2
+avsa.com;Anahtar kelime;tekirdağ avşa feribot fiyatları;9,0;17,0;-8,0;0;0;22;0,0;2
+avsa.com;Anahtar kelime;tekirdağ saraylar feribot saatleri;7,8;7,9;-0,1;1;0;22;0,0;2
+avsa.com;Anahtar kelime;yarar otel avşa;18,8;13,7;5,1;0;0;22;0,0;2
+avsa.com;Anahtar kelime;yenikapı bursa feribot saatleri;16,6;19,5;-2,9;0;0;22;0,0;2
+avsa.com;Anahtar kelime;yiğitler köyü;6,6;6,8;-0,2;0;0;22;0,0;2
+avsa.com;Anahtar kelime;avşa adası konaklama;13,9;9,2;4,7;1;0;21;0,0;2
+avsa.com;Anahtar kelime;avşa adası oteller;21,3;11,7;9,6;0;0;21;0,0;2
 avsa.com;Anahtar kelime;avşa adasına ulaşım;39,7;13,5;26,2;0;0;21;0,0;2
+avsa.com;Anahtar kelime;dilay apart;5,9;14,8;-8,9;0;0;21;0,0;2
+avsa.com;Anahtar kelime;elmas apart fotoğraflar;8,6;8,1;0,5;0;0;21;0,0;2
 avsa.com;Anahtar kelime;erdek barbaros feribot fiyatları;9,8;8,5;1,3;0;0;21;0,0;2
-avsa.com;Anahtar kelime;fantasia;4,8;4,9;-0,1;0;0;21;0,0;2
-avsa.com;Anahtar kelime;fethiye dikmen apart;15,9;16,2;-0,3;0;0;21;0,0;2
+avsa.com;Anahtar kelime;fantasia;5,0;4,9;0,1;0;0;21;0,0;2
 avsa.com;Anahtar kelime;istanbul bursa feribot kaç saat;24,2;17,5;6,7;0;0;21;0,0;2
-avsa.com;Anahtar kelime;istanbul erdek feribot;19,4;14,2;5,2;0;0;21;0,0;2
+avsa.com;Anahtar kelime;istanbul erdek feribot;19,6;13,3;6,3;0;0;21;0,0;2
 avsa.com;Anahtar kelime;istanbul marmara adası feribot;21,6;19,7;1,9;0;0;21;0,0;2
 avsa.com;Anahtar kelime;mudanya arabalı feribot seferleri;12,9;14,3;-1,4;0;0;21;0,0;2
-avsa.com;Anahtar kelime;tanz avşa;50,8;19,3;31,5;0;0;21;0,0;2
-avsa.com;Anahtar kelime;yarar otel avşa;18,8;14,0;4,8;0;0;21;0,0;2
+avsa.com;Anahtar kelime;yenikapı bursa feribot bileti;14,0;15,7;-1,7;0;0;21;0,0;2
 avsa.com;Anahtar kelime;arabalı vapur bursa;16,1;10,8;5,3;0;0;20;0,0;2
+avsa.com;Anahtar kelime;avşa adası nerde;8,0;8,6;-0,6;0;0;20;0,0;2
+avsa.com;Anahtar kelime;avşa neresi;;10,0;yeni;;0;20;0,0;2
 avsa.com;Anahtar kelime;avşar otel;1,5;7,0;-5,5;0;0;20;0,0;2
-avsa.com;Anahtar kelime;erdek paşalimanı adası otelleri;9,1;10,1;-1,0;0;0;20;0,0;2
-avsa.com;Anahtar kelime;istanbul bursa gemi;;6,3;yeni;;0;20;0,0;2
-avsa.com;Anahtar kelime;tekirdağ avşa seferleri;21,5;14,9;6,6;0;0;20;0,0;2
-avsa.com;Anahtar kelime;yenikapı bursa feribot bileti;14,0;15,5;-1,5;0;0;20;0,0;2
+avsa.com;Anahtar kelime;feribot mudanya istanbul;;6,3;yeni;;0;20;0,0;2
+avsa.com;Anahtar kelime;istanbul bursa gemi;6,0;6,3;-0,3;0;0;20;0,0;2
+avsa.com;Anahtar kelime;tekirdağ avşa seferleri;12,5;14,9;-2,4;0;0;20;0,0;2
+avsa.com;Anahtar kelime;uludağ apart;;11,3;yeni;;0;20;0,0;2
 avsa.com;Anahtar kelime;yenikapıdan bursaya arabalı vapur var mı;10,5;10,7;-0,2;0;0;20;0,0;2
-avsa.com;Anahtar kelime;yıldız 78 butik otel;3,6;3,4;0,2;2;0;20;0,0;2
-avsa.com;Anahtar kelime;tekirdağ marmara adası feribot saatleri;6,0;7,0;-1,0;0;3;43;7,0;1
-avsa.com;Anahtar kelime;ömer kaptan avşa;6,4;3,4;3,0;1;3;38;7,9;1
+avsa.com;Anahtar kelime;tekirdağ marmara adası feribot saatleri;6,5;7,0;-0,5;0;3;43;7,0;1
+avsa.com;Anahtar kelime;ömer kaptan avşa;5,9;3,3;2,6;1;3;39;7,7;1
+avsa.com;Anahtar kelime;avşa adası nasıl gidilir;12,9;7,3;5,6;1;3;35;8,6;1
 avsa.com;Anahtar kelime;yener c;6,1;7,2;-1,1;0;2;32;6,2;1
-avsa.com;Anahtar kelime;avşa taksi;6,4;3,2;3,2;17;2;31;6,5;1
-avsa.com;Anahtar kelime;avşa adası bilet fiyatları;19,5;18,2;1,3;0;1;24;4,2;1
-avsa.com;Anahtar kelime;avşa adası yiğitler köyü;39,2;9,3;29,9;0;1;24;4,2;1
-avsa.com;Anahtar kelime;ambarlı bandırma feribot fiyatları;13,3;7,7;5,6;2;1;23;4,3;1
-avsa.com;Anahtar kelime;avşa apart;15,3;16,3;-1,0;0;1;23;4,3;1
-avsa.com;Anahtar kelime;tekirdağ marmara adası;7,7;9,2;-1,5;0;1;22;4,5;1
-avsa.com;Anahtar kelime;abşa;8,2;19,4;-11,2;0;1;21;4,8;1
-avsa.com;Anahtar kelime;avşa tekirdağ feribot seferleri;8,1;7,2;0,9;0;1;21;4,8;1
-avsa.com;Anahtar kelime;avşa;16,6;11,8;4,8;59;137;1113;12,3;0
-avsa.com;Anahtar kelime;avşa erdek feribot saatleri;10,9;9,0;1,9;1;11;108;10,2;0
-avsa.com;Anahtar kelime;avşa adası feribot;6,2;5,9;0,3;1;9;79;11,4;0
-avsa.com;Anahtar kelime;marmara erdek feribot seferleri;10,3;5,4;4,9;1;5;50;10,0;0
-avsa.com;Anahtar kelime;avşa adası pansiyon;15,8;7,8;8,0;3;5;42;11,9;0
-avsa.com;Anahtar kelime;avşa seferleri;38,1;12,1;26,0;1;5;40;12,5;0
-avsa.com;Anahtar kelime;avşa ulaşım;11,6;6,5;5,1;5;13;37;35,1;0
-avsa.com;Anahtar kelime;marmara adası erdek feribot saatleri;7,3;4,0;3,3;2;8;36;22,2;0
-avsa.com;Anahtar kelime;erdek saraylar feribot;7,6;7,0;0,6;1;4;34;11,8;0
-avsa.com;Anahtar kelime;marmara adası erdek feribot seferleri;8,7;4,5;4,2;0;3;27;11,1;0
-avsa.com;Anahtar kelime;marmara roro bilet al;6,4;18,9;-12,5;2;2;25;8,0;0
-avsa.com;Anahtar kelime;avşa adası'na nasıl gidilir;6,8;6,8;0,0;1;3;24;12,5;0
-avsa.com;Anahtar kelime;erdek marmara adası feribot seferleri;17,9;7,5;10,4;0;2;24;8,3;0
-avsa.com;Anahtar kelime;avşa pansiyon fiyatları;10,4;12,8;-2,4;5;5;20;25,0;0
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/bursa-feribot-seferleri-ve-saatleri;11,4;9,3;2,1;4;4;8159;0,0;812
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli;11,9;8,5;3,4;8;9;1619;0,6;153
-avsa.com;Sayfa;https://www.avsa.com/hava-durumu;14,2;9,9;4,3;5;0;1157;0,0;116
-avsa.com;Sayfa;https://www.avsa.com/avsa-ani-motel;12,3;12,2;0,1;11;1;1131;0,1;112
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri;22,7;12,1;10,6;5;20;921;2,2;72
-avsa.com;Sayfa;https://www.avsa.com/avsa-elite-otel;11,0;12,3;-1,3;0;1;651;0,2;64
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/tekirdag-marmara;21,4;17,7;3,7;2;16;736;2,2;58
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/marmara-roro-ile-avsaya-ulasim;21,0;14,7;6,3;2;0;582;0,0;58
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/marmara-erdek;30,1;12,5;17,6;3;45;870;5,2;42
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/erdek-tekirdag;16,9;15,2;1,7;6;4;457;0,9;42
-avsa.com;Sayfa;https://www.avsa.com/;23,9;18,4;5,5;72;153;1915;8,0;39
-avsa.com;Sayfa;https://www.avsa.com/avsa-adasina-nasil-gidilir;15,6;17,4;-1,8;10;8;399;2,0;32
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-ido-seferleri;21,1;18,2;2,9;5;1;317;0,3;31
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/genel;14,3;16,7;-2,4;0;9;380;2,4;29
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/tekirdag-bandirma-feribot-seferleri-ve-saatleri;10,6;12,8;-2,2;36;27;506;5,3;24
-avsa.com;Sayfa;https://www.avsa.com/avsa-altinkum-tatil-konaklari.html;11,5;7,5;4,0;0;0;232;0,0;23
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/omer-kaptan;8,7;9,0;-0,3;4;6;271;2,2;21
-avsa.com;Sayfa;https://www.avsa.com/omerdeniz;6,4;12,4;-6,0;1;0;210;0,0;21
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/gestas-avsa-adasi-seferleri;32,2;16,7;15,5;2;2;205;1,0;18
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli#avsa-adasi-haritada-nerede;8,7;9,4;-0,7;0;0;165;0,0;16
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli#avsaya-nereden-nasil-gidilir;8,7;9,5;-0,8;0;0;165;0,0;16
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/adalar-1;9,1;10,1;-1,0;13;9;241;3,7;15
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/erdek-avsa;23,7;16,5;7,2;1;4;180;2,2;14
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli#il-ilce-ve-mahalle-bilgisi;8,7;9,3;-0,6;0;0;143;0,0;14
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/oz-kaptan;13,9;13,0;0,9;4;5;180;2,8;13
+avsa.com;Anahtar kelime;avşa taksi;6,6;3,2;3,4;15;2;30;6,7;1
+avsa.com;Anahtar kelime;marmara adası tekirdağ feribot seferleri;9,2;6,5;2,7;0;2;28;7,1;1
+avsa.com;Anahtar kelime;tekirdağ bandırma feribot;29,7;18,4;11,3;1;2;26;7,7;1
+avsa.com;Anahtar kelime;ambarlı bandırma feribot fiyatları;13,3;7,6;5,7;2;1;25;4,0;1
+avsa.com;Anahtar kelime;avşa apart;15,2;15,7;-0,5;0;1;24;4,2;1
+avsa.com;Anahtar kelime;tekirdağ marmara adası;7,7;9,1;-1,4;0;1;24;4,2;1
+avsa.com;Anahtar kelime;avşa anı motel;5,5;11,6;-6,1;6;1;23;4,3;1
+avsa.com;Anahtar kelime;avşa tekirdağ feribot seferleri;8,1;7,1;1,0;0;1;23;4,3;1
+avsa.com;Anahtar kelime;abşa;8,2;19,0;-10,8;0;1;21;4,8;1
+avsa.com;Anahtar kelime;avşa;16,1;11,7;4,4;66;131;1126;11,6;0
+avsa.com;Anahtar kelime;avşa erdek feribot saatleri;10,9;9,0;1,9;1;11;107;10,3;0
+avsa.com;Anahtar kelime;avşa adası feribot;6,2;6,0;0,2;1;10;81;12,3;0
+avsa.com;Anahtar kelime;marmara erdek feribot seferleri;10,3;5,1;5,2;1;7;55;12,7;0
+avsa.com;Anahtar kelime;avşa adası pansiyon;15,8;7,5;8,3;3;5;44;11,4;0
+avsa.com;Anahtar kelime;avşa seferleri;38,1;11,8;26,3;1;5;41;12,2;0
+avsa.com;Anahtar kelime;marmara adası erdek feribot saatleri;7,3;3,8;3,5;2;8;37;21,6;0
+avsa.com;Anahtar kelime;erdek saraylar feribot;7,7;6,9;0,8;1;4;33;12,1;0
+avsa.com;Anahtar kelime;avşa ulaşım;11,2;6,5;4,7;6;12;31;38,7;0
+avsa.com;Anahtar kelime;marmara adası erdek feribot seferleri;8,6;3,9;4,7;0;7;31;22,6;0
+avsa.com;Anahtar kelime;avşa adası yiğitler köyü;42,2;6,8;35,4;0;2;25;8,0;0
+avsa.com;Anahtar kelime;erdek marmara adası feribot seferleri;16,7;7,6;9,1;0;2;24;8,3;0
+avsa.com;Anahtar kelime;marmara roro bilet al;6,3;20,0;-13,7;2;3;23;13,0;0
+avsa.com;Anahtar kelime;avşa adası'na nasıl gidilir;6,2;6,9;-0,7;2;2;22;9,1;0
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/bursa-feribot-seferleri-ve-saatleri;11,4;9,1;2,3;4;4;8397;0,0;836
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli;11,7;8,5;3,2;8;9;1687;0,5;160
+avsa.com;Sayfa;https://www.avsa.com/hava-durumu;13,9;9,8;4,1;5;0;1166;0,0;117
+avsa.com;Sayfa;https://www.avsa.com/avsa-ani-motel;12,3;12,0;0,3;10;2;1135;0,2;112
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri;21,9;11,9;10,0;5;20;957;2,1;76
+avsa.com;Sayfa;https://www.avsa.com/avsa-elite-otel;11,3;12,0;-0,7;0;1;634;0,2;62
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/marmara-roro-ile-avsaya-ulasim;19,6;15,0;4,6;2;0;578;0,0;58
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/tekirdag-marmara;21,3;17,7;3,6;3;16;730;2,2;57
+avsa.com;Sayfa;https://www.avsa.com/;23,7;18,5;5,2;79;146;1883;7,8;42
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/genel;14,5;15,6;-1,1;0;12;514;2,3;39
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/erdek-tekirdag;16,6;15,6;1,0;6;6;447;1,3;39
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/marmara-erdek;28,6;12,1;16,5;3;56;916;6,1;36
+avsa.com;Sayfa;https://www.avsa.com/avsa-adasina-nasil-gidilir;15,1;17,5;-2,4;11;7;390;1,8;32
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-ido-seferleri;20,9;18,4;2,5;4;1;309;0,3;30
+avsa.com;Sayfa;https://www.avsa.com/avsa-altinkum-tatil-konaklari.html;11,4;7,6;3,8;0;0;236;0,0;24
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/tekirdag-bandirma-feribot-seferleri-ve-saatleri;11,2;12,7;-1,5;37;28;511;5,5;23
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/erdek-marmara;21,2;19,8;1,4;1;7;294;2,4;22
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/omer-kaptan;8,5;9,0;-0,5;4;6;269;2,2;21
+avsa.com;Sayfa;https://www.avsa.com/omerdeniz;6,5;12,2;-5,7;1;0;210;0,0;21
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/gestas-avsa-adasi-seferleri;31,8;16,0;15,8;2;2;215;0,9;20
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli#avsa-adasi-haritada-nerede;10,0;9,1;0,9;0;0;179;0,0;18
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli#avsaya-nereden-nasil-gidilir;10,0;9,2;0,8;0;0;179;0,0;18
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-nereye-bagli#il-ilce-ve-mahalle-bilgisi;10,0;9,0;1,0;0;0;158;0,0;16
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/adalar-1;8,9;10,5;-1,6;13;9;236;3,8;15
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/erdek-avsa;22,6;17,2;5,4;2;4;187;2,1;15
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/oz-kaptan;13,8;13,0;0,8;4;5;179;2,8;13
+avsa.com;Sayfa;https://www.avsa.com/blue-sea-otel;13,3;19,5;-6,2;2;0;116;0,0;12
 avsa.com;Sayfa;https://www.avsa.com/haberler/avsada-7-aralik-pazartesi-kuvvetli-ruzgar;;6,8;yeni;;5;159;3,1;11
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-yigitler-koyu;19,4;7,2;12,2;0;1;118;0,8;11
-avsa.com;Sayfa;https://www.avsa.com/temel-motel-2-merkez.html;15,1;15,2;-0,1;0;0;106;0,0;11
-avsa.com;Sayfa;https://www.avsa.com/ege-motel;7,5;8,5;-1,0;1;0;103;0,0;10
-avsa.com;Sayfa;https://www.avsa.com/dikmen-apart;13,8;12,6;1,2;0;0;96;0,0;10
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/posta-kodu;5,0;5,2;-0,2;0;0;93;0,0;9
-avsa.com;Sayfa;https://www.avsa.com/buyulubag-sarap-evi;3,2;3,8;-0,6;0;0;93;0,0;9
-avsa.com;Sayfa;https://www.avsa.com/furkan;7,0;6,9;0,1;0;0;92;0,0;9
-avsa.com;Sayfa;https://www.avsa.com/dikmen-apart.html;11,8;12,6;-0,8;0;0;86;0,0;9
-avsa.com;Sayfa;https://www.avsa.com/mari-pembe-by-ozkaptan.html;13,2;12,4;0,8;0;0;76;0,0;8
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-gezilecek-yerler;30,4;11,5;18,9;0;3;95;3,2;7
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/bandirma-ambarli;26,7;9,4;17,3;1;1;84;1,2;7
-avsa.com;Sayfa;https://www.avsa.com/avsar-apart;23,3;8,8;14,5;0;1;79;1,3;7
-avsa.com;Sayfa;https://www.avsa.com/dikmen-suit;6,0;4,1;1,9;2;1;78;1,3;7
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/ekinlik-adasi-koutali;20,6;11,1;9,5;1;0;74;0,0;7
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasina-araba-ile-nasil-gidilir;22,6;19,6;3,0;3;4;100;4,0;6
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/ankaradan-avsa-adasina-nasil-gidilir;25,1;11,3;13,8;0;3;89;3,4;6
-avsa.com;Sayfa;https://www.avsa.com/cankiri-apart-motel;18,6;15,5;3,1;0;0;64;0,0;6
-avsa.com;Sayfa;https://www.avsa.com/korhan.html;8,4;9,8;-1,4;1;0;63;0,0;6
-avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/ambarli-bandirma;26,8;16,3;10,5;3;2;71;2,8;5
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/genel#adanin-konumu;;11,7;yeni;;0;108;0,0;11
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/genel#avsa-hakkinda-genel-bilgi;;11,7;yeni;;0;108;0,0;11
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-yigitler-koyu;19,2;6,8;12,4;0;2;119;1,7;10
+avsa.com;Sayfa;https://www.avsa.com/ege-motel;6,4;8,4;-2,0;1;0;105;0,0;10
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/genel#avsa-adi-nereden-geliyor;;11,8;yeni;;0;102;0,0;10
+avsa.com;Sayfa;https://www.avsa.com/dikmen-apart;13,9;12,6;1,3;0;0;96;0,0;10
+avsa.com;Sayfa;https://www.avsa.com/temel-motel-2-merkez.html;14,9;15,3;-0,4;0;0;96;0,0;10
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/genel#avsa-adasinda-gezilecek-yerler;;11,7;yeni;;1;104;1,0;9
+avsa.com;Sayfa;https://www.avsa.com/furkan;7,1;6,8;0,3;0;0;92;0,0;9
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/posta-kodu;4,8;5,2;-0,4;0;0;89;0,0;9
+avsa.com;Sayfa;https://www.avsa.com/buyulubag-sarap-evi;3,1;3,8;-0,7;0;0;86;0,0;9
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/bandirma-ambarli;26,2;10,1;16,1;1;1;92;1,1;8
+avsa.com;Sayfa;https://www.avsa.com/dikmen-apart.html;11,9;12,5;-0,6;0;0;85;0,0;8
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-gezilecek-yerler;28,6;11,7;16,9;0;3;96;3,1;7
+avsa.com;Sayfa;https://www.avsa.com/dikmen-suit;6,1;4,1;2,0;2;1;79;1,3;7
+avsa.com;Sayfa;https://www.avsa.com/avsar-apart;16,2;8,8;7,4;0;1;78;1,3;7
+avsa.com;Sayfa;https://www.avsa.com/mari-pembe-by-ozkaptan.html;13,1;12,8;0,3;0;0;73;0,0;7
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/ekinlik-adasi-koutali;19,2;11,1;8,1;1;0;72;0,0;7
+avsa.com;Sayfa;https://www.avsa.com/cankiri-apart-motel;18,6;16,2;2,4;0;0;67;0,0;7
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasina-araba-ile-nasil-gidilir;23,4;18,2;5,2;3;4;99;4,0;6
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/ankaradan-avsa-adasina-nasil-gidilir;23,6;11,3;12,3;0;3;89;3,4;6
+avsa.com;Sayfa;https://www.avsa.com/feribot-seferleri/ambarli-bandirma;28,1;14,4;13,7;4;1;74;1,4;6
+avsa.com;Sayfa;https://www.avsa.com/korhan.html;8,4;9,8;-1,4;1;0;64;0,0;6
 avsa.com;Sayfa;https://www.avsa.com/haberler/marmara-rorodan-3-aralik-persembe-icin-sefer;;7,7;yeni;;1;56;1,8;5
-avsa.com;Sayfa;https://www.avsa.com/atacan-apart-motel;9,1;13,6;-4,5;0;0;47;0,0;5
-avsa.com;Sayfa;https://www.avsa.com/mercan-apart.html;6,2;4,0;2,2;0;0;46;0,0;5
-avsa.com;Sayfa;https://www.avsa.com/yener-ciner-gemisi.html;6,7;6,6;0,1;1;4;79;5,1;4
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/bursadan-avsa-adasina-nasil-gidilir;22,7;10,7;12,0;3;1;52;1,9;4
+avsa.com;Sayfa;https://www.avsa.com/atacan-apart-motel;9,2;16,5;-7,3;0;0;50;0,0;5
+avsa.com;Sayfa;https://www.avsa.com/mercan-apart.html;6,2;3,9;2,3;0;0;48;0,0;5
+avsa.com;Sayfa;https://www.avsa.com/yener-ciner-gemisi.html;6,7;6,5;0,2;1;4;81;4,9;4
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/bursadan-avsa-adasina-nasil-gidilir;22,5;10,7;11,8;3;1;53;1,9;4
 avsa.com;Sayfa;https://www.avsa.com/haberler/ciner-roro-marmara-adasi-avsa-erdek-hattinda-sefer;;6,8;yeni;;0;44;0,0;4
-avsa.com;Sayfa;https://www.avsa.com/hilal-pansiyon.html;7,8;13,2;-5,4;0;0;44;0,0;4
-avsa.com;Sayfa;https://www.avsa.com/yaren-turku-evi;6,9;7,7;-0,8;0;0;40;0,0;4
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-gece-hayati;5,4;17,1;-11,7;0;0;35;0,0;4
-avsa.com;Sayfa;https://www.avsa.com/motel-fantasia;9,0;9,3;-0,3;0;0;34;0,0;3
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-fotograflari;13,4;11,0;2,4;0;0;33;0,0;3
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-aquapark-ve-havuzlu-oteller;54,0;9,1;44,9;0;0;31;0,0;3
-avsa.com;Sayfa;https://www.avsa.com/avsa-arena-beach-hotel;20,3;17,1;3,2;0;0;31;0,0;3
-avsa.com;Sayfa;https://www.avsa.com/catuk;4,1;5,8;-1,7;1;0;30;0,0;3
+avsa.com;Sayfa;https://www.avsa.com/hilal-pansiyon.html;8,7;13,2;-4,5;0;0;44;0,0;4
+avsa.com;Sayfa;https://www.avsa.com/yaren-turku-evi;6,9;7,7;-0,8;0;0;41;0,0;4
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-gece-hayati;5,4;17,2;-11,8;0;0;39;0,0;4
+avsa.com;Sayfa;https://www.avsa.com/catuk;3,7;5,9;-2,2;1;0;38;0,0;4
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-fotograflari;15,2;10,7;4,5;0;0;37;0,0;4
+avsa.com;Sayfa;https://www.avsa.com/motel-fantasia;9,0;9,2;-0,2;0;1;36;2,8;3
+avsa.com;Sayfa;https://www.avsa.com/uludag-apart;18,7;10,6;8,1;3;1;35;2,9;3
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-adasi-aquapark-ve-havuzlu-oteller;54,0;9,1;44,9;0;0;34;0,0;3
+avsa.com;Sayfa;https://www.avsa.com/yuksel-motel.html;7,0;11,1;-4,1;1;0;31;0,0;3
+avsa.com;Sayfa;https://www.avsa.com/vera-apart;;10,2;yeni;;0;28;0,0;3
 avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/avsa-kadinlar-plaji;9,7;7,5;2,2;0;0;27;0,0;3
+avsa.com;Sayfa;https://www.avsa.com/avsa-arena-beach-hotel;18,2;18,6;-0,4;0;0;27;0,0;3
 avsa.com;Sayfa;https://www.avsa.com/gunes-motel;14,4;9,8;4,6;0;0;27;0,0;3
-avsa.com;Sayfa;https://www.avsa.com/efe-suit;8,4;8,1;0,3;0;1;28;3,6;2
-avsa.com;Sayfa;https://www.avsa.com/tanz;5,4;14,1;-8,7;1;0;25;0,0;2
-avsa.com;Sayfa;https://www.avsa.com/ucar-pansiyon-daireler;3,5;11,9;-8,4;0;0;25;0,0;2
-avsa.com;Sayfa;https://www.avsa.com/doga-apart;21,1;16,1;5,0;0;0;24;0,0;2
-avsa.com;Sayfa;https://www.avsa.com/yuksel-motel.html;7,0;11,4;-4,4;1;0;24;0,0;2
-avsa.com;Sayfa;https://www.avsa.com/avsa-ozkan-sitesi-villa;6,9;6,7;0,2;0;0;23;0,0;2
-avsa.com;Sayfa;https://www.avsa.com/darcin-elmas-apart;8,2;8,3;-0,1;0;0;23;0,0;2
-avsa.com;Sayfa;https://www.avsa.com/yarar-otel;11,3;15,4;-4,1;0;0;21;0,0;2
-avsa.com;Sayfa;https://www.avsa.com/uludag-apart;21,5;10,6;10,9;3;2;33;6,1;1
-avsa.com;Sayfa;https://www.avsa.com/ayberk-otel;18,7;18,9;-0,2;1;2;32;6,2;1
-avsa.com;Sayfa;https://www.avsa.com/duyurular;13,1;5,2;7,9;6;17;48;35,4;0
+avsa.com;Sayfa;https://www.avsa.com/tanz;5,4;14,0;-8,6;1;0;26;0,0;3
+avsa.com;Sayfa;https://www.avsa.com/efe-suit;8,4;12,2;-3,8;0;1;32;3,1;2
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi;29,5;19,6;9,9;0;1;28;3,6;2
+avsa.com;Sayfa;https://www.avsa.com/ucar-pansiyon-daireler;4,2;11,5;-7,3;0;0;25;0,0;2
+avsa.com;Sayfa;https://www.avsa.com/avsa-ozkan-sitesi-villa;6,9;6,9;0,0;0;0;24;0,0;2
+avsa.com;Sayfa;https://www.avsa.com/doga-apart;19,7;17,0;2,7;0;0;24;0,0;2
+avsa.com;Sayfa;https://www.avsa.com/darcin-elmas-apart;8,6;8,3;0,3;0;0;22;0,0;2
+avsa.com;Sayfa;https://www.avsa.com/lara-zeynep-apart;8,0;14,9;-6,9;0;0;21;0,0;2
+avsa.com;Sayfa;https://www.avsa.com/yarar-otel;11,2;15,2;-4,0;0;0;21;0,0;2
+avsa.com;Sayfa;https://www.avsa.com/cinar-otel;29,6;12,7;16,9;0;0;20;0,0;2
+avsa.com;Sayfa;https://www.avsa.com/ayberk-otel;18,4;18,9;-0,5;1;2;32;6,2;1
+avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/izmirden-avsa-adasina-nasil-gidilir;3,2;14,8;-11,6;2;1;21;4,8;1
+avsa.com;Sayfa;https://www.avsa.com/duyurular;13,1;5,4;7,7;6;17;49;34,7;0
 avsa.com;Sayfa;https://www.avsa.com/avsa-feribot-seferleri-iptal-mi;;6,3;yeni;;5;37;13,5;0
-avsa.com;Sayfa;https://www.avsa.com/ada-rehberi/izmirden-avsa-adasina-nasil-gidilir;3,8;13,0;-9,2;1;2;24;8,3;0
-erdek.com;Anahtar kelime;erdek yol tarifi;7,8;5,9;1,9;0;1;434;0,2;42
-erdek.com;Anahtar kelime;erdek taksi;6,8;6,4;0,4;11;5;238;2,1;19
-erdek.com;Anahtar kelime;erdek bandırma otobüs saatleri;10,7;8,2;2,5;0;2;168;1,2;15
-erdek.com;Anahtar kelime;paşalimanı adası;11,3;11,6;-0,3;0;1;134;0,7;12
-erdek.com;Anahtar kelime;bandırma erdek otobüs saatleri;9,0;7,3;1,7;1;3;140;2,1;11
-erdek.com;Anahtar kelime;erdek gezilecek yerler;11,3;13,8;-2,5;0;2;119;1,7;10
-erdek.com;Anahtar kelime;erdek köyleri;13,8;8,5;5,3;0;1;108;0,9;10
-erdek.com;Anahtar kelime;erdek avşa feribot saatleri;20,5;13,4;7,1;1;0;100;0,0;10
-erdek.com;Anahtar kelime;tekirdağ erdek feribot;16,9;10,7;6,2;0;1;89;1,1;8
-erdek.com;Anahtar kelime;paşalimanı;11,4;11,0;0,4;1;0;77;0,0;8
-erdek.com;Anahtar kelime;erdek feribot seferleri;9,7;11,5;-1,8;1;1;78;1,3;7
-erdek.com;Anahtar kelime;erdek marmara adası feribot;10,0;15,5;-5,5;2;1;76;1,3;7
-erdek.com;Anahtar kelime;erdek feribot iskelesi;20,0;15,6;4,4;0;0;70;0,0;7
-erdek.com;Anahtar kelime;paşalimanı adası nerede kalınır;11,5;10,2;1,3;0;0;66;0,0;7
+erdek.com;Anahtar kelime;erdek yol tarifi;7,8;5,9;1,9;0;1;463;0,2;45
+erdek.com;Anahtar kelime;erdek taksi;6,7;6,6;0,1;11;6;239;2,5;18
+erdek.com;Anahtar kelime;erdek bandırma otobüs saatleri;10,5;8,3;2,2;0;2;169;1,2;15
+erdek.com;Anahtar kelime;bandırma erdek otobüs saatleri;8,7;7,3;1,4;1;3;141;2,1;11
+erdek.com;Anahtar kelime;paşalimanı adası;11,5;11,5;0,0;0;1;124;0,8;11
+erdek.com;Anahtar kelime;erdek gezilecek yerler;11,3;13,9;-2,6;0;2;117;1,7;10
+erdek.com;Anahtar kelime;erdek köyleri;13,6;8,5;5,1;0;1;109;0,9;10
+erdek.com;Anahtar kelime;erdek avşa feribot saatleri;20,0;13,3;6,7;1;0;101;0,0;10
+erdek.com;Anahtar kelime;erdek feribot seferleri;9,5;11,6;-2,1;2;0;76;0,0;8
+erdek.com;Anahtar kelime;tekirdağ erdek feribot;14,4;10,7;3,7;0;1;78;1,3;7
+erdek.com;Anahtar kelime;erdek feribot iskelesi;20,0;15,3;4,7;0;0;72;0,0;7
+erdek.com;Anahtar kelime;paşalimanı adası nerede kalınır;11,6;10,2;1,4;0;0;67;0,0;7
 erdek.com;Anahtar kelime;avşa adası;13,0;8,3;4,7;0;3;90;3,3;6
-erdek.com;Anahtar kelime;erdek çakıl köyü;11,4;10,8;0,6;0;1;71;1,4;6
-erdek.com;Anahtar kelime;balıklı köyü;8,7;9,6;-0,9;1;0;61;0,0;6
-erdek.com;Anahtar kelime;erdek otobüs saatleri;9,8;6,9;2,9;0;3;76;3,9;5
-erdek.com;Anahtar kelime;erdek avşa feribot;29,0;15,0;14,0;1;1;58;1,7;5
-erdek.com;Anahtar kelime;bandırma erdek arası kaç km;;9,2;yeni;;0;53;0,0;5
-erdek.com;Anahtar kelime;avşa erdek feribot saatleri;16,9;11,1;5,8;0;0;50;0,0;5
-erdek.com;Anahtar kelime;marmara roro;41,8;11,3;30,5;0;0;50;0,0;5
-erdek.com;Anahtar kelime;istanbul erdek feribot;;14,3;yeni;;0;49;0,0;5
-erdek.com;Anahtar kelime;erdek tekirdağ feribot kaç saat;11,9;11,3;0,6;0;0;47;0,0;5
-erdek.com;Anahtar kelime;erdek tekirdağ feribot;11,5;11,4;0,1;0;1;49;2,0;4
-erdek.com;Anahtar kelime;erdek paşalimanı adası;11,2;11,3;-0,1;0;1;47;2,1;4
-erdek.com;Anahtar kelime;erdek feribot;17,8;17,5;0,3;1;0;41;0,0;4
-erdek.com;Anahtar kelime;erdek garaj taksi;8,5;7,2;1,3;0;0;39;0,0;4
+erdek.com;Anahtar kelime;erdek marmara adası feribot;9,9;15,8;-5,9;2;1;72;1,4;6
+erdek.com;Anahtar kelime;erdek çakıl köyü;11,3;10,8;0,5;0;1;68;1,5;6
+erdek.com;Anahtar kelime;balıklı köyü;8,8;9,5;-0,7;1;0;59;0,0;6
+erdek.com;Anahtar kelime;bandırma erdek arası kaç km;;9,3;yeni;;0;58;0,0;6
+erdek.com;Anahtar kelime;paşalimanı;11,2;11,2;0,0;1;0;56;0,0;6
+erdek.com;Anahtar kelime;erdek otobüs saatleri;9,8;7,1;2,7;0;3;79;3,8;5
+erdek.com;Anahtar kelime;erdek avşa feribot;29,0;14,8;14,2;1;1;61;1,6;5
+erdek.com;Anahtar kelime;erdek tekirdağ feribot kaç saat;11,7;15,3;-3,6;0;0;53;0,0;5
+erdek.com;Anahtar kelime;avşa erdek feribot saatleri;16,4;11,1;5,3;0;0;50;0,0;5
+erdek.com;Anahtar kelime;marmara roro;36,0;11,4;24,6;0;0;49;0,0;5
+erdek.com;Anahtar kelime;istanbul erdek feribot;15,0;14,3;0,7;0;0;47;0,0;5
+erdek.com;Anahtar kelime;erdek tekirdağ feribot;11,6;11,2;0,4;0;1;53;1,9;4
+erdek.com;Anahtar kelime;erdek feribot;17,3;17,7;-0,4;1;0;40;0,0;4
+erdek.com;Anahtar kelime;erdek garaj taksi;7,9;7,3;0,6;0;0;38;0,0;4
+erdek.com;Anahtar kelime;erdek tekirdağ feribot fiyatları;20,2;11,5;8,7;0;0;36;0,0;4
+erdek.com;Anahtar kelime;erdek tekirdağ feribot seferleri;11,0;10,2;0,8;0;0;36;0,0;4
+erdek.com;Anahtar kelime;narlı;;10,4;yeni;;0;36;0,0;4
 erdek.com;Anahtar kelime;deniz taksi erdek;7,2;4,7;2,5;1;0;35;0,0;4
-erdek.com;Anahtar kelime;erdek ormanlı köyü;13,8;11,3;2,5;0;1;41;2,4;3
+erdek.com;Anahtar kelime;erdek paşalimanı adası;11,2;11,3;-0,1;0;1;45;2,2;3
+erdek.com;Anahtar kelime;erdek ormanlı köyü;13,6;11,2;2,4;0;1;43;2,3;3
 erdek.com;Anahtar kelime;gönen erdek otobüs saatleri;;8,1;yeni;;1;41;2,4;3
-erdek.com;Anahtar kelime;roro seferleri;13,5;10,0;3,5;0;1;41;2,4;3
-erdek.com;Anahtar kelime;erdek taksi durakları;6,7;5,2;1,5;4;1;40;2,5;3
-erdek.com;Anahtar kelime;erdek;8,5;10,6;-2,1;0;1;39;2,6;3
-erdek.com;Anahtar kelime;erdek limanı;4,8;6,3;-1,5;0;1;39;2,6;3
-erdek.com;Anahtar kelime;erdek tekirdağ feribot seferleri;11,0;10,4;0,6;0;0;34;0,0;3
-erdek.com;Anahtar kelime;erdek bandırma arası kaç km;;9,2;yeni;;0;33;0,0;3
+erdek.com;Anahtar kelime;erdek taksi durakları;6,5;5,4;1,1;4;1;40;2,5;3
+erdek.com;Anahtar kelime;roro seferleri;12,7;9,8;2,9;0;1;40;2,5;3
+erdek.com;Anahtar kelime;erdek bandırma arası kaç km;;9,2;yeni;;0;34;0,0;3
+erdek.com;Anahtar kelime;erdek limanı;4,8;6,4;-1,6;1;0;34;0,0;3
+erdek.com;Anahtar kelime;istanbul erdek kaç km;;8,4;yeni;;0;34;0,0;3
 erdek.com;Anahtar kelime;erdek taksi telefon numarası;9,4;6,5;2,9;0;0;33;0,0;3
-erdek.com;Anahtar kelime;erdek tekirdağ feribot fiyatları;20,2;11,5;8,7;0;0;33;0,0;3
-erdek.com;Anahtar kelime;narlı;;10,6;yeni;;0;32;0,0;3
-erdek.com;Anahtar kelime;paşa limanı adası;9,5;11,3;-1,8;1;0;32;0,0;3
-erdek.com;Anahtar kelime;ballıpınar köyü;;11,5;yeni;;0;31;0,0;3
-erdek.com;Anahtar kelime;istanbul erdek kaç km;;8,4;yeni;;0;31;0,0;3
+erdek.com;Anahtar kelime;ballıpınar köyü;;11,5;yeni;;0;32;0,0;3
+erdek.com;Anahtar kelime;erdek istanbul arası kaç km;6,0;9,0;-3,0;0;0;31;0,0;3
+erdek.com;Anahtar kelime;erdek koyları;8,2;8,3;-0,1;0;0;31;0,0;3
 erdek.com;Anahtar kelime;erdek ormanlı evrim pansiyon guesthouse official website;;5,7;yeni;;0;30;0,0;3
-erdek.com;Anahtar kelime;erdek koyları;8,2;8,3;-0,1;0;0;29;0,0;3
+erdek.com;Anahtar kelime;paşalimanı adası gezilecek yerler;14,0;12,6;1,4;0;0;29;0,0;3
 erdek.com;Anahtar kelime;aydın kaptan 2 sefer saatleri;;10,0;yeni;;0;28;0,0;3
-erdek.com;Anahtar kelime;bandirma erdek otobus ucreti 2026;3,5;6,9;-3,4;0;0;28;0,0;3
-erdek.com;Anahtar kelime;çakıl köyü erdek;10,6;11,1;-0,5;0;0;28;0,0;3
-erdek.com;Anahtar kelime;erdek istanbul arası kaç km;;9,0;yeni;;0;27;0,0;3
-erdek.com;Anahtar kelime;paşalimanı adası gezilecek yerler;14,0;12,6;1,4;0;0;27;0,0;3
-erdek.com;Anahtar kelime;tekirdağ erdek feribot fiyatları;21,7;10,9;10,8;0;0;26;0,0;3
-erdek.com;Anahtar kelime;erdek bandırma minibüs saatleri;14,5;9,6;4,9;0;0;25;0,0;2
-erdek.com;Anahtar kelime;erdek hava durumu saatlik;8,8;8,8;0,0;0;0;25;0,0;2
-erdek.com;Anahtar kelime;erdek nasıl gidilir;9,3;10,0;-0,7;0;0;25;0,0;2
+erdek.com;Anahtar kelime;bandirma erdek otobus ucreti 2026;4,3;7,0;-2,7;0;0;28;0,0;3
+erdek.com;Anahtar kelime;erdek nasıl gidilir;9,2;10,2;-1,0;0;0;28;0,0;3
+erdek.com;Anahtar kelime;kapıdağ yarımadası yol tarifi;;12,5;yeni;;0;27;0,0;3
+erdek.com;Anahtar kelime;paşa limanı adası;10,7;10,9;-0,2;1;0;27;0,0;3
+erdek.com;Anahtar kelime;tekirdağ erdek feribot fiyatları;21,7;10,7;11,0;0;0;27;0,0;3
+erdek.com;Anahtar kelime;çakıl köyü erdek;10,3;11,2;-0,9;0;0;27;0,0;3
+erdek.com;Anahtar kelime;erdek;7,9;11,5;-3,6;0;1;30;3,3;2
+erdek.com;Anahtar kelime;erdek saraylar feribot saatleri;10,4;7,7;2,7;0;1;27;3,7;2
 erdek.com;Anahtar kelime;tekirdağ, erdek feribot fiyatları;11,0;9,9;1,1;0;0;25;0,0;2
-erdek.com;Anahtar kelime;çakıl köyü;9,3;10,0;-0,7;0;0;25;0,0;2
 erdek.com;Anahtar kelime;balıkesir erdek yol tarifi;10,0;7,3;2,7;0;0;23;0,0;2
+erdek.com;Anahtar kelime;erdek bandırma minibüs saatleri;13,7;9,7;4,0;0;0;23;0,0;2
+erdek.com;Anahtar kelime;erdek eskişehir otobüs;;16,6;yeni;;0;23;0,0;2
 erdek.com;Anahtar kelime;erdek tekirdağ feribot fiyatları 2026;8,4;7,3;1,1;1;0;23;0,0;2
-erdek.com;Anahtar kelime;kapıdağ yarımadası yol tarifi;;8,7;yeni;;0;23;0,0;2
-erdek.com;Anahtar kelime;paşalimanı adası konaklama;13,9;15,3;-1,4;0;0;23;0,0;2
-erdek.com;Anahtar kelime;erdek eskişehir otobüs;;16,5;yeni;;0;22;0,0;2
-erdek.com;Anahtar kelime;erdek bandırma otobüs fiyatları;9,0;7,8;1,2;0;0;21;0,0;2
-erdek.com;Anahtar kelime;erdek istanbul feribot;4,6;12,0;-7,4;0;0;21;0,0;2
+erdek.com;Anahtar kelime;çakıl köyü;9,6;9,9;-0,3;0;0;22;0,0;2
 erdek.com;Anahtar kelime;erdek liman;7,3;14,5;-7,2;0;0;21;0,0;2
-erdek.com;Anahtar kelime;erdek ilçe emniyet müdürlüğü;11,1;12,7;-1,6;0;0;20;0,0;2
-erdek.com;Anahtar kelime;paşalimanı adası balıklı köyü pansiyon;11,9;10,3;1,6;0;0;20;0,0;2
-erdek.com;Anahtar kelime;erdek gönen otobüs saatleri;;4,3;yeni;;3;39;7,7;1
-erdek.com;Anahtar kelime;toronto otel erdek;4,2;6,6;-2,4;0;3;38;7,9;1
-erdek.com;Anahtar kelime;erdek saraylar feribot;10,7;8,3;2,4;0;2;32;6,2;1
-erdek.com;Anahtar kelime;marmara roro seferleri iptal mi;;6,6;yeni;;2;27;7,4;1
-erdek.com;Anahtar kelime;erdek saraylar feribot saatleri;10,4;7,8;2,6;0;1;25;4,0;1
-erdek.com;Anahtar kelime;gestaş erdek avşa sefer saatleri;13,1;9,3;3,8;1;1;21;4,8;1
-erdek.com;Anahtar kelime;erdek bandırma otobüs saatleri 2026;7,0;4,5;2,5;1;3;31;9,7;0
-erdek.com;Anahtar kelime;erdek şehir içi otobüs saatleri;7,1;4,3;2,8;0;3;29;10,3;0
-erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri;16,3;12,0;4,3;9;8;982;0,8;90
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/ulasim;59,0;7,3;51,7;0;2;605;0,3;58
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/pasalimani-adasi;11,2;11,8;-0,6;2;2;464;0,4;44
-erdek.com;Sayfa;https://www.erdek.com/erdek-otobus-saatleri/120-erdek-bandirma;9,5;7,8;1,7;4;9;461;2,0;37
-erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari;7,9;5,8;2,1;15;6;308;1,9;25
-erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri/erdek-avsa;38,1;18,6;19,5;2;3;258;1,2;23
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/avsa-adasi;38,7;7,8;30,9;3;4;237;1,7;20
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/istanbuldan-erdege-nasil-gidilir;8,0;12,0;-4,0;1;5;230;2,2;18
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-limani;8,3;9,1;-0,8;0;1;187;0,5;18
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi?kategori=koyler;14,5;13,0;1,5;3;1;160;0,6;15
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-cakil-koyu;10,7;11,3;-0,6;0;1;146;0,7;14
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/balikli-koyu;10,4;10,7;-0,3;1;0;138;0,0;14
+erdek.com;Anahtar kelime;paşalimanı adası konaklama;14,0;15,3;-1,3;0;0;21;0,0;2
+erdek.com;Anahtar kelime;erdek bandırma otobüs fiyatları;9,0;7,8;1,2;0;0;20;0,0;2
+erdek.com;Anahtar kelime;erdek istanbul feribot;5,7;12,1;-6,4;0;0;20;0,0;2
+erdek.com;Anahtar kelime;erdek otobüs;;15,5;yeni;;0;20;0,0;2
+erdek.com;Anahtar kelime;paşalimanı adası balıklı köyü pansiyon;12,4;9,8;2,6;0;0;20;0,0;2
+erdek.com;Anahtar kelime;toronto otel erdek;4,2;6,7;-2,5;0;3;41;7,3;1
+erdek.com;Anahtar kelime;erdek gönen otobüs saatleri;;4,4;yeni;;3;40;7,5;1
+erdek.com;Anahtar kelime;erdek saraylar feribot;10,6;8,3;2,3;0;2;31;6,5;1
+erdek.com;Anahtar kelime;marmara roro seferleri iptal mi;;6,8;yeni;;2;28;7,1;1
+erdek.com;Anahtar kelime;gestaş erdek avşa sefer saatleri;12,8;9,3;3,5;1;1;20;5,0;1
+erdek.com;Anahtar kelime;erdek şehir içi otobüs saatleri;7,1;4,3;2,8;0;3;30;10,0;0
+erdek.com;Anahtar kelime;erdek bandırma otobüs saatleri 2026;6,8;4,7;2,1;1;3;29;10,3;0
+erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri;15,6;12,1;3,5;10;7;939;0,7;87
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/ulasim;59,0;7,3;51,7;0;2;640;0,3;62
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/pasalimani-adasi;11,4;11,8;-0,4;2;2;420;0,5;40
+erdek.com;Sayfa;https://www.erdek.com/erdek-otobus-saatleri/120-erdek-bandirma;9,3;7,9;1,4;4;9;459;2,0;37
+erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari;7,7;5,9;1,8;15;7;297;2,4;23
+erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri/erdek-avsa;37,8;18,9;18,9;2;3;261;1,1;23
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/avsa-adasi;35,5;7,4;28,1;3;4;246;1,6;21
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/istanbuldan-erdege-nasil-gidilir;9,7;11,8;-2,1;1;5;242;2,1;19
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-limani;8,1;9,2;-1,1;1;0;183;0,0;18
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi?kategori=koyler;14,4;12,9;1,5;3;1;162;0,6;15
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/balikli-koyu;10,4;10,9;-0,5;1;0;139;0,0;14
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-cakil-koyu;10,7;11,3;-0,6;0;1;139;0,7;13
 erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi?kategori=gezi;11,6;17,2;-5,6;0;2;138;1,4;12
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/ormanli-koyu;11,5;11,6;-0,1;0;1;126;0,8;12
-erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri/erdek-saraylar;19,4;19,3;0,1;0;1;114;0,9;10
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/pasalimani-koyu;14,2;14,9;-0,7;0;1;113;0,9;10
-erdek.com;Sayfa;https://www.erdek.com/erdek-otobus-saatleri;15,5;9,7;5,8;0;9;176;5,1;9
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/narli-koyu;;10,5;yeni;;0;84;0,0;8
-erdek.com;Sayfa;https://www.erdek.com/erdek-otobus-saatleri/122-gonen-erdek;;6,5;yeni;;4;113;3,5;7
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-gezilecek-yerler;9,7;16,5;-6,8;0;1;79;1,3;7
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-plajlari-ve-koylari;19,0;15,9;3,1;0;0;64;0,0;6
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/belkis-koyu;9,7;9,0;0,7;2;0;63;0,0;6
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/ballipinar-koyu;;10,2;yeni;;0;62;0,0;6
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi?kategori=ulasim;9,4;18,9;-9,5;0;0;62;0,0;6
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-ocaklar;19,4;13,9;5,5;0;0;61;0,0;6
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/ormanli-koyu;11,4;11,6;-0,2;0;1;125;0,8;11
+erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri/erdek-saraylar;19,2;19,7;-0,5;0;1;118;0,8;11
+erdek.com;Sayfa;https://www.erdek.com/erdek-otobus-saatleri;14,3;10,0;4,3;1;8;182;4,4;10
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/pasalimani-koyu;14,2;15,0;-0,8;0;1;112;0,9;10
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/narli-koyu;;10,0;yeni;;0;103;0,0;10
+erdek.com;Sayfa;https://www.erdek.com/erdek-otobus-saatleri/122-gonen-erdek;;6,7;yeni;;4;116;3,4;8
+erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri/erdek-tekirdag;;13,2;yeni;;0;78;0,0;8
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-plajlari-ve-koylari;19,0;17,8;1,2;0;0;70;0,0;7
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/ballipinar-koyu;;10,0;yeni;;0;69;0,0;7
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/belkis-koyu;9,7;9,3;0,4;2;0;66;0,0;7
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-gezilecek-yerler;8,9;17,6;-8,7;0;1;70;1,4;6
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-ocaklar;12,9;15,1;-2,2;0;0;61;0,0;6
 erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/cicek-taksi-duragi;21,0;8,6;12,4;0;0;59;0,0;6
-erdek.com;Sayfa;https://www.erdek.com/hava-durumu;9,3;11,8;-2,5;0;0;57;0,0;6
-erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri/erdek-tekirdag;;13,2;yeni;;0;55;0,0;6
-erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/deniz-taksi-duragi;10,2;6,4;3,8;2;0;53;0,0;5
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-koyleri;;10,5;yeni;;0;47;0,0;5
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/yukariyapici-koyu;11,8;10,7;1,1;0;0;47;0,0;5
-erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-emniyet-mudurlugu;11,1;12,3;-1,2;0;1;47;2,1;4
-erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/erdek-deniz-taksi-efe;8,9;9,2;-0,3;0;0;44;0,0;4
+erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/deniz-taksi-duragi;10,2;6,1;4,1;2;0;50;0,0;5
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-koyleri;;10,4;yeni;;0;48;0,0;5
+erdek.com;Sayfa;https://www.erdek.com/hava-durumu;8,9;12,5;-3,6;0;0;48;0,0;5
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/yukariyapici-koyu;11,9;10,7;1,2;0;0;47;0,0;5
 erdek.com;Sayfa;https://www.erdek.com/erdek-feribot-seferleri-iptal-mi;;10,0;yeni;;0;43;0,0;4
-erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/erdek-taksi-duragi;;9,2;yeni;;0;35;0,0;4
+erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/erdek-taksi-duragi;;9,4;yeni;;0;43;0,0;4
+erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/erdek-deniz-taksi-efe;9,0;9,1;-0,1;0;0;42;0,0;4
+erdek.com;Sayfa;https://www.erdek.com/erdek-sehirlerarasi-otobus/erdek-eskisehir-otobus;;19,2;yeni;;0;37;0,0;4
 erdek.com;Sayfa;https://www.erdek.com/haberler/marmara-roronun-2-aralik-erdek-seferleri-hava;;7,1;yeni;;3;61;4,9;3
-erdek.com;Sayfa;https://www.erdek.com/erdek-toronto-otel;5,6;6,4;-0,8;0;3;56;5,4;3
-erdek.com;Sayfa;https://www.erdek.com/erdek-sehirlerarasi-otobus/erdek-eskisehir-otobus;;18,6;yeni;;0;34;0,0;3
+erdek.com;Sayfa;https://www.erdek.com/erdek-toronto-otel;5,6;6,4;-0,8;0;3;60;5,0;3
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdek-emniyet-mudurlugu;11,3;12,3;-1,0;0;1;40;2,5;3
 erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/meydan-taksi-duragi;16,2;6,3;9,9;0;0;32;0,0;3
-erdek.com;Sayfa;https://www.erdek.com/erdek-sehirlerarasi-otobus/erdek-bursa-otobus;;20,0;yeni;;0;30;0,0;3
 erdek.com;Sayfa;https://www.erdek.com/erdek-ormanli-evrim-pansiyon;;6,0;yeni;;0;26;0,0;3
+erdek.com;Sayfa;https://www.erdek.com/erdek-yucel-hotel;11,5;11,6;-0,1;0;0;26;0,0;3
 erdek.com;Sayfa;https://www.erdek.com/haberler/erdek-saraylar-hattinda-3-aralikta-marmara-roro;;6,8;yeni;;2;36;5,6;2
-erdek.com;Sayfa;https://www.erdek.com/erdek-yucel-hotel;11,5;12,0;-0,5;0;0;25;0,0;2
 erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/kapidag-sahil-taksi-duragi;20,2;9,5;10,7;0;0;23;0,0;2
-izmir.gen.tr;Anahtar kelime;535;6,2;7,2;-1,0;0;0;97;0,0;10
+erdek.com;Sayfa;https://www.erdek.com/erdek-rehberi/erdekte-ne-yenir;14,0;10,3;3,7;0;0;20;0,0;2
+erdek.com;Sayfa;https://www.erdek.com/erdek-taksi-duraklari/garaj-taksi-duragi;;6,9;yeni;;0;20;0,0;2
+izmir.gen.tr;Anahtar kelime;535;6,6;7,3;-0,7;0;0;106;0,0;11
 izmir.gen.tr;Anahtar kelime;445;6,1;5,4;0,7;1;0;60;0,0;6
-izmir.gen.tr;Anahtar kelime;327;8,5;7,3;1,2;0;0;47;0,0;5
+izmir.gen.tr;Anahtar kelime;ab can izmir akademi (suda simirna) konak;6,7;6,7;0,0;0;0;47;0,0;5
 izmir.gen.tr;Anahtar kelime;490;;6,9;yeni;;0;43;0,0;4
-izmir.gen.tr;Anahtar kelime;ab can izmir akademi (suda simirna) konak;6,7;6,6;0,1;0;0;34;0,0;3
-izmir.gen.tr;Anahtar kelime;özel dentafil ağız ve diş sağlığı polikliniği karşıyaka yorumları;;9,2;yeni;;0;26;0,0;3
-izmir.gen.tr;Anahtar kelime;295;5,2;7,7;-2,5;0;0;20;0,0;2
-izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/535;6,2;9,8;-3,6;0;0;112;0,0;11
+izmir.gen.tr;Anahtar kelime;327;7,3;7,4;-0,1;0;0;37;0,0;4
+izmir.gen.tr;Anahtar kelime;özel dentafil ağız ve diş sağlığı polikliniği karşıyaka yorumları;;9,2;yeni;;0;29;0,0;3
+izmir.gen.tr;Anahtar kelime;295;5,2;10,5;-5,3;0;0;21;0,0;2
+izmir.gen.tr;Anahtar kelime;532;;9,4;yeni;;0;20;0,0;2
+izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/535;6,6;10,4;-3,8;0;0;123;0,0;12
 izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/445;7,3;5,4;1,9;1;0;60;0,0;6
-izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/327;8,5;8,2;0,3;0;0;49;0,0;5
+izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/izmir-ilk-yardim-egitim-merkezleri/ozel-ab-can-izmir-akademi-ilkyardim-egitim-merkezi;6,7;6,7;0,0;0;0;47;0,0;5
 izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/490;;6,9;yeni;;0;43;0,0;4
-izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/izmir-ilk-yardim-egitim-merkezleri/ozel-ab-can-izmir-akademi-ilkyardim-egitim-merkezi;6,7;6,6;0,1;0;0;34;0,0;3
-izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/izmir-agiz-ve-dis-sagligi-merkezleri/ozel-dentafil-agiz-ve-dis-sagligi-poliklinigi;;9,4;yeni;;0;32;0,0;3
-izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/945;8,3;13,7;-5,4;0;0;23;0,0;2
+izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/327;7,3;8,4;-1,1;0;0;39;0,0;4
+izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/izmir-agiz-ve-dis-sagligi-merkezleri/ozel-dentafil-agiz-ve-dis-sagligi-poliklinigi;;9,5;yeni;;0;35;0,0;4
+izmir.gen.tr;Sayfa;https://www.izmir.gen.tr/eshot-hatlari/532;;9,4;yeni;;0;20;0,0;2
 tatil.gen.tr;Anahtar kelime;mevlana pide;1,5;3,4;-1,9;0;0;110;0,0;11
 tatil.gen.tr;Anahtar kelime;osmanlı döner serdivan;10,0;9,7;0,3;0;0;86;0,0;9
 tatil.gen.tr;Anahtar kelime;bolu kartalkaya;7,6;7,7;-0,1;0;0;70;0,0;7
 tatil.gen.tr;Anahtar kelime;çıldır gölü;4,0;12,8;-8,8;0;0;69;0,0;7
 tatil.gen.tr;Anahtar kelime;zorkun yaylası;12,6;7,9;4,7;0;0;66;0,0;7
-tatil.gen.tr;Anahtar kelime;gelibolu yarımadası nerede;;4,0;yeni;;0;39;0,0;4
-tatil.gen.tr;Anahtar kelime;malatya kız yurdu;1,1;3,7;-2,6;0;0;39;0,0;4
+tatil.gen.tr;Anahtar kelime;şölen çorba;1,1;3,1;-2,0;0;1;70;1,4;6
+tatil.gen.tr;Anahtar kelime;gelibolu yarımadası nerede;;3,9;yeni;;0;42;0,0;4
 tatil.gen.tr;Anahtar kelime;köz kanat;1,7;5,1;-3,4;0;0;38;0,0;4
 tatil.gen.tr;Anahtar kelime;linaria;13,0;4,2;8,8;0;0;37;0,0;4
 tatil.gen.tr;Anahtar kelime;tillo nerede;9,7;9,4;0,3;1;0;36;0,0;4
-tatil.gen.tr;Anahtar kelime;dönerci mehmet usta;2,8;3,2;-0,4;0;0;35;0,0;4
+tatil.gen.tr;Anahtar kelime;malatya kız yurdu;1,1;4,1;-3,0;0;0;35;0,0;4
 tatil.gen.tr;Anahtar kelime;poyrazlar gölü;2,1;7,4;-5,3;0;1;37;2,7;3
 tatil.gen.tr;Anahtar kelime;köfteci yusuf yol tarifi;8,0;6,0;2,0;0;1;35;2,9;3
+tatil.gen.tr;Anahtar kelime;dönerci mehmet usta;2,7;3,3;-0,6;0;0;33;0,0;3
 tatil.gen.tr;Anahtar kelime;kanatçı erkan usta;;9,5;yeni;;0;31;0,0;3
 tatil.gen.tr;Anahtar kelime;köşe döner sivas;;14,5;yeni;;0;31;0,0;3
 tatil.gen.tr;Anahtar kelime;en yakın köfteci yusuf yol tarifi;8,5;7,6;0,9;1;0;30;0,0;3
@@ -447,97 +463,98 @@ tatil.gen.tr;Anahtar kelime;kerpe nerede;48,5;10,1;38,4;0;0;23;0,0;2
 tatil.gen.tr;Anahtar kelime;the hunger elazığ;8,9;11,8;-2,9;0;0;23;0,0;2
 tatil.gen.tr;Anahtar kelime;kartalkaya;10,0;11,7;-1,7;0;0;21;0,0;2
 tatil.gen.tr;Anahtar kelime;perşembe yaylası;3,0;6,0;-3,0;3;0;21;0,0;2
-tatil.gen.tr;Anahtar kelime;saray ocakbaşı;5,1;4,7;0,4;0;0;21;0,0;2
 tatil.gen.tr;Anahtar kelime;kars çıldır gölü;20,0;14,2;5,8;0;0;20;0,0;2
+tatil.gen.tr;Anahtar kelime;saray ocakbaşı;4,8;4,9;-0,1;0;0;20;0,0;2
 tatil.gen.tr;Anahtar kelime;sosta katık;1,5;7,7;-6,2;0;0;20;0,0;2
+tatil.gen.tr;Anahtar kelime;öz dereköy balık restaurant;9,0;9,8;-0,8;0;0;20;0,0;2
 tatil.gen.tr;Anahtar kelime;ılgın nerede;;11,5;yeni;;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/altkat-lokal-kadikoy;4,3;5,2;-0,9;0;0;236;0,0;24
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/mevlana-pide-kebap-sincan;7,2;3,4;3,8;0;0;151;0,0;15
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/osmanli-doner-serdivan;3,6;7,2;-3,6;0;0;141;0,0;14
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/elazig/gezilecek-yerler/harput;3,2;8,8;-5,6;1;0;126;0,0;13
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/mevlana-pide-kebap-sincan;7,0;3,4;3,6;0;0;150;0,0;15
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/osmanli-doner-serdivan;3,6;7,1;-3,5;0;0;142;0,0;14
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/elazig/gezilecek-yerler/harput;3,2;8,6;-5,4;1;0;129;0,0;13
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/elmacioglu-iskender-melikgazi;22,3;3,1;19,2;0;0;117;0,0;12
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/bolu/gezilecek-yerler/kartalkaya;7,6;9,9;-2,3;0;0;114;0,0;11
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/komagene-karakopru;1,4;3,8;-2,4;0;0;106;0,0;11
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-basiskele-2;3,5;4,2;-0,7;0;1;113;0,9;10
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/komagene-karakopru;1,5;3,9;-2,4;0;0;101;0,0;10
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/izmir/gezilecek-yerler/alsancak;13,3;12,6;0,7;0;0;89;0,0;9
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/guzide-gebze;4,8;3,4;1,4;0;1;90;1,1;8
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/solen-corba-sultanbeyli;5,7;4,6;1,1;0;1;89;1,1;8
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-bozuyuk;2,6;4,3;-1,7;0;0;82;0,0;8
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/karafaki-cankaya;2,2;7,9;-5,7;0;0;78;0,0;8
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/guzide-gebze;4,7;3,4;1,3;0;1;92;1,1;8
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/solen-corba-sultanbeyli;5,2;4,7;0,5;0;1;86;1,2;8
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-bozuyuk;2,6;4,3;-1,7;0;0;81;0,0;8
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/kose-doner-sivas-merkez;21,0;10,8;10,2;0;0;77;0,0;8
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/malatya-yurtlari;3,2;9,8;-6,6;0;0;77;0,0;8
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/karafaki-cankaya;2,1;8,1;-6,0;0;0;76;0,0;8
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/kars/gezilecek-yerler/cildir-golu;11,8;14,6;-2,8;0;0;76;0,0;8
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/siirt/gezilecek-yerler/veysel-karani-turbesi;1,8;3,3;-1,5;9;2;86;2,3;7
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/balikci-halil-konyaalti;3,5;4,2;-0,7;0;1;83;1,2;7
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/osmaniye/gezilecek-yerler/zorkun-yaylasi;9,4;9,4;0,0;0;0;73;0,0;7
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/istanbul/gezilecek-yerler/belgrad-ormani;1,3;3,7;-2,4;1;0;67;0,0;7
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-odunpazari;5,2;4,0;1,2;2;0;66;0,0;7
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/malatya-yurtlari;3,7;10,0;-6,3;0;0;66;0,0;7
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/siirt/gezilecek-yerler/veysel-karani-turbesi;1,7;3,4;-1,7;9;2;82;2,4;6
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/balikci-halil-konyaalti;3,1;4,8;-1,7;0;1;70;1,4;6
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-odunpazari;4,9;4,1;0,8;2;0;63;0,0;6
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/oncu-doner-bayrakli;11,0;4,1;6,9;0;0;63;0,0;6
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/azbar-dunya-lezzetleri-odunpazari;6,8;4,5;2,3;0;0;60;0,0;6
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/kandira-sosta-katik-doner;1,2;6,5;-5,3;0;0;60;0,0;6
 tatil.gen.tr;Sayfa;https://www.tatil.gen.tr/kofteci-yusuf-gemlik-3;;7,1;yeni;;0;60;0,0;6
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/karabaglar-yurtlari;1,7;3,4;-1,7;0;0;59;0,0;6
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/balik-pisirme-evi-cankaya;2,0;6,1;-4,1;1;0;58;0,0;6
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/azbar-dunya-lezzetleri-odunpazari;7,3;3,7;3,6;0;0;59;0,0;6
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/linaria-pastanesi-restaurant-sincan;4,1;4,2;-0,1;0;0;58;0,0;6
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/altin-sis-kebap-salonu-fatih;8,0;3,7;4,3;0;0;55;0,0;6
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/altin-sis-kebap-salonu-fatih;8,0;3,6;4,4;0;0;57;0,0;6
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/balik-pisirme-evi-cankaya;2,0;6,2;-4,2;1;0;57;0,0;6
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/deniz-balik-ekmek-konyaalti;5,4;9,6;-4,2;1;0;55;0,0;6
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/koz-kanat-atasehir;3,4;8,1;-4,7;0;0;55;0,0;6
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/donerci-mahmut-usta-bayrakli;4,2;3,3;0,9;0;1;58;1,7;5
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/koz-kanat-atasehir;3,4;8,3;-4,9;0;0;54;0,0;5
 tatil.gen.tr;Sayfa;https://www.tatil.gen.tr/bizim-dedenin-yeri-cayirbagi-meram;8,2;4,4;3,8;0;0;53;0,0;5
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/garnish-elazig;9,1;11,2;-2,1;0;0;49;0,0;5
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/meshur-zuzu-ciger-ve-kebap-salonu-haliliye;7,2;5,5;1,7;0;0;49;0,0;5
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/canakkale/gezilecek-yerler/gelibolu-yarimadasi-tarihi-alani;43,6;4,5;39,1;0;0;48;0,0;5
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/akbati-mangal-the-food-esenyurt;2,9;3,3;-0,4;0;0;46;0,0;5
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/polat-iskembe-kelle-paca-esenyurt;6,0;5,5;0,5;0;0;46;0,0;5
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/canakkale/gezilecek-yerler/gelibolu-yarimadasi-tarihi-alani;43,6;4,6;39,0;0;0;45;0,0;4
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/kocaeli/gezilecek-yerler/kerpe-ve-kefken;28,3;14,9;13,4;0;0;45;0,0;4
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/polat-iskembe-kelle-paca-esenyurt;5,9;5,6;0,3;0;0;45;0,0;4
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/kocaeli/gezilecek-yerler/kerpe-ve-kefken;30,3;13,4;16,9;0;0;44;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/rize/gezilecek-yerler/ayder-yaylasi;4,7;17,7;-13,0;3;0;44;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-finike;2,9;3,3;-0,4;0;0;43;0,0;4
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/donerci-mehmet-usta-kadikoy;3,2;3,1;0,1;0;0;41;0,0;4
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/hd-iskender-kadikoy;2,7;6,4;-3,7;0;0;41;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/siirt/tillo;13,2;13,0;0,2;1;0;41;0,0;4
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/donerci-mehmet-usta-kadikoy;3,1;3,2;-0,1;0;0;40;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/istanbul-yurtlari;5,4;6,3;-0,9;0;0;39;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/kanatci-erkan-usta-serdivan;10,0;9,1;0,9;0;0;39;0,0;4
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/karaman/gezilecek-yerler/yunus-emre-turbesi;6,0;10,0;-4,0;10;0;39;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/ordu/gezilecek-yerler/cambasi-yaylasi;51,0;13,7;37,3;0;0;39;0,0;4
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/hd-iskender-kadikoy;2,7;6,8;-4,1;0;0;38;0,0;4
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/karaman/gezilecek-yerler/yunus-emre-turbesi;6,0;10,2;-4,2;10;0;38;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/olgunlar-kara-firin-restoran-kandira;10,8;9,4;1,4;0;0;37;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/pideci-yucel-yakutiye;;9,9;yeni;;0;37;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/silahan-ocakbasi-pendik;10,4;7,9;2,5;0;0;37;0,0;4
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/karabaglar-yurtlari;1,7;4,6;-2,9;0;0;36;0,0;4
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/salas-lahmacun-sultanbeyli-2;2,0;6,9;-4,9;0;0;35;0,0;4
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/mezzaluna-cankaya;1,8;6,0;-4,2;0;1;43;2,3;3
+tatil.gen.tr;Sayfa;https://www.tatil.gen.tr/kecioren-yurtlari;2,1;3,5;-1,4;0;0;35;0,0;4
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/mezzaluna-cankaya;1,8;6,1;-4,3;0;1;42;2,4;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/sakarya/gezilecek-yerler/poyrazlar-golu;2,3;8,1;-5,8;0;1;39;2,6;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-kulu;5,6;9,0;-3,4;0;1;37;2,7;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/kofteci-yusuf-kulu;5,6;9,2;-3,6;0;1;36;2,8;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/konya/ilgin;50,7;10,4;40,3;0;0;34;0,0;3
-tatil.gen.tr;Sayfa;https://www.tatil.gen.tr/kecioren-yurtlari;2,2;3,5;-1,3;0;0;34;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/adanali-durumcu-sultanbeyli;1,4;3,7;-2,3;0;0;33;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/caldiran-konaklama;;13,6;yeni;;0;33;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/adanali-durumcu-sultanbeyli;1,4;3,8;-2,4;0;0;32;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/usak/gezilecek-yerler/ulubey-kanyonu;2,7;7,0;-4,3;1;0;32;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/tokat/gezilecek-yerler/ballica-magarasi;2,1;3,8;-1,7;5;0;33;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/afyonkarahisar/gezilecek-yerler/ayazini-koyu;11,9;12,5;-0,6;0;0;30;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/corbaci-mudavim-bagcilar;3,3;7,4;-4,1;0;0;30;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/donerci-serkan-usta-besiktas;1,7;3,7;-2,0;0;0;30;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/samsun/gezilecek-yerler/atakum-sahili;7,8;6,8;1,0;4;0;30;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/tasfirin-atasehir;10,8;15,9;-5,1;0;0;30;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/the-hunger-elazig;9,1;11,3;-2,2;0;0;30;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/eskisehir-yurtlari;7,4;8,3;-0,9;0;0;29;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/yelken-restoran-cafe-derince;16,9;13,9;3,0;0;0;30;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/inci-yeni-nesil-sahne-isparta;7,9;8,8;-0,9;0;0;29;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/azdavay-otelleri;12,3;15,0;-2,7;0;0;28;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/inci-yeni-nesil-sahne-isparta;7,9;9,1;-1,2;0;0;28;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/tokat/gezilecek-yerler/ballica-magarasi;2,1;4,2;-2,1;5;0;28;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/urfali-ocakbasi-izmit;2,9;4,9;-2,0;0;0;28;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/yelken-restoran-cafe-derince;18,9;14,8;4,1;0;0;28;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/eskisehir-yurtlari;7,3;8,5;-1,2;0;0;28;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/ardahan/gezilecek-yerler/cildir-golu;13,1;11,7;1,4;0;0;27;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/vav-burger-homemade-burgers-meram;6,5;7,7;-1,2;0;0;27;0,0;3
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/ustam-pide-lahmacun-korfez;7,2;6,3;0,9;0;0;26;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/oz-derekoy-balikcilik-ilkadim;7,7;7,7;0,0;0;0;27;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/urfali-ocakbasi-izmit;2,8;5,0;-2,2;0;0;27;0,0;3
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/usak/gezilecek-yerler/ulubey-kanyonu;2,6;8,0;-5,4;1;0;27;0,0;3
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/elazig/gezilecek-yerler/keban-baraji-golu;7,0;4,3;2,7;2;1;33;3,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/kirsehir/gezilecek-yerler/kaman-kalehoyuk;2,6;11,1;-8,5;0;1;27;3,7;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/mardin/gezilecek-yerler/mardin-eski-sehir;4,0;4,0;0,0;1;1;26;3,8;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/ferida-kadikoy;1,2;4,1;-2,9;0;0;25;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/maydonoz-doner-talas;2,9;4,4;-1,5;0;0;25;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/nevsehir/gezilecek-yerler/kozakli-kaplicalari;23,6;11,6;12,0;0;0;25;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/osmanli-pide-lahmacun-sapanca;5,0;9,5;-4,5;0;0;25;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/osmanli-pide-lahmacun-sapanca;4,3;9,5;-5,2;0;0;25;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/otel-asko-batman;10,2;9,7;0,5;0;0;25;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/oz-derekoy-balikcilik-ilkadim;9,0;7,1;1,9;0;0;25;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/ustam-pide-lahmacun-korfez;7,3;6,1;1,2;0;0;25;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/vav-burger-homemade-burgers-meram;5,9;8,2;-2,3;0;0;25;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/batman/gezilecek-yerler/raman-dagi;8,9;19,5;-10,6;0;0;24;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/bursa/gezilecek-yerler/emir-sultan-camii;2,2;5,0;-2,8;0;0;24;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/duzici-otelleri;12,0;13,0;-1,0;0;0;24;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/efsane-kebap-kartepe;6,3;4,8;1,5;0;0;24;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/hakkari/gezilecek-yerler/cilo-daglari;44,9;19,5;25,4;0;0;24;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/sungurlu-otelleri;;15,8;yeni;;0;24;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/tod-restaurant-cankaya;6,0;12,4;-6,4;0;0;24;0,0;2
@@ -545,26 +562,24 @@ tatil.gen.tr;Sayfa;https://tatil.gen.tr/firuze-ocakbasi-merkezefendi;6,6;8,2;-1,
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/lavas-center-atakum-2;1,6;11,5;-9,9;0;0;23;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/ordu/gezilecek-yerler/persembe-yaylasi;4,1;5,5;-1,4;3;0;23;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/sahil-kofte-corba-24-7-suleymanpasa;9,0;8,4;0,6;0;0;23;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/saray-ocakbasi-buca;4,6;7,0;-2,4;0;0;23;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/yildirim-balikcilik-pendik;8,2;7,7;0,5;0;0;23;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/antalya-restoranlari;27,0;11,7;15,3;0;0;22;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/bitlis/gezilecek-yerler/nemrut-krater-golu;17,1;13,5;3,6;0;0;22;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/donerci-baba-cerkezkoy;20,0;6,4;13,6;0;0;22;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/isparta-yurtlari;4,9;13,5;-8,6;0;0;22;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/efsane-kebap-kartepe;5,8;5,1;0,7;0;0;22;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/saray-ocakbasi-buca;4,4;7,3;-2,9;0;0;22;0,0;2
 tatil.gen.tr;Sayfa;https://www.tatil.gen.tr/kayseri-yurtlari;2,0;16,0;-14,0;0;0;22;0,0;2
 tatil.gen.tr;Sayfa;https://www.tatil.gen.tr/kilis-yurtlari;1,6;8,4;-6,8;0;0;22;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/abooov-kebap-kadikoy;5,1;18,4;-13,3;0;0;21;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/balkan-lokantasi-fatih;2,0;14,6;-12,6;0;0;21;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/cankiri/gezilecek-yerler/cankiri-tuz-magarasi;7,8;14,0;-6,2;0;0;21;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/mersin/gezilecek-yerler/tarsus;14,6;8,9;5,7;0;0;21;0,0;2
+tatil.gen.tr;Sayfa;https://tatil.gen.tr/kemal-usta-waffles-elazig-merkez;5,7;9,4;-3,7;1;0;21;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/yildiz-restaurant-kocasinan;6,2;12,6;-6,4;0;0;21;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/abooov-kebap-kadikoy;5,1;15,9;-10,8;0;0;20;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/balkan-lokantasi-fatih;2,0;12,3;-10,3;0;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/domanic-konaklama;12,3;13,4;-1,1;1;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/guven-tekirdag-koftecisi-muratli;;7,5;yeni;;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/karadeniz-pide-adana-mutfagi-cerkezkoy;8,7;8,8;-0,1;1;0;20;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/kemal-usta-waffles-elazig-merkez;5,7;9,8;-4,1;1;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/maidan-big-chefs-cankaya;5,8;5,3;0,5;0;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/oztat-lahmacun-pide-izmit;3,2;5,8;-2,6;0;0;20;0,0;2
-tatil.gen.tr;Sayfa;https://tatil.gen.tr/serdivan-balik-evi;;9,7;yeni;;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/ustam-ocakbasi-kadikoy;5,5;5,3;0,2;0;0;20;0,0;2
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/istanbul/gezilecek-yerler/kiz-kulesi;6,3;12,1;-5,8;0;1;25;4,0;1
 tatil.gen.tr;Sayfa;https://tatil.gen.tr/lezzet-duragi-mehmet-usta-sahinbey;;4,2;yeni;;1;20;5,0;1
